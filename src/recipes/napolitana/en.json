@@ -1,80 +1,108 @@
 {
   "meta": {
     "title": "Neapolitan Pizza Recipe & Step-by-Step Dough Protocol | NapoliProtocol",
-    "description": "Homemade Neapolitan pizza recipe with a preferment, dough calculator, 3-day schedule and oven guide in 13 steps. By Jhonathan Sousa.",
+    "description": "Homemade Neapolitan pizza recipe with a preferment, dough calculator, 3-day schedule and oven guide in 12 steps. By Jhonathan Sousa.",
     "ogTitle": "Neapolitan Pizza Protocol",
     "imgAlt": "Neapolitan Pizza Protocol, by Jhonathan Sousa",
     "og": {
       "eyebrow": "Neapolitan pizza at home",
       "title": "Neapolitan Pizza Protocol",
-      "sub": "Recipe, schedule and oven in 13 steps, calibrated bake after bake.",
+      "sub": "Recipe, schedule and oven in 12 steps, calibrated bake after bake.",
       "by": "by Jhonathan Sousa"
     }
   },
   "html": {
-    "panel.note": "Defaults = version 1.0, consolidated after the first bake. Your values are saved in this browser.",
+    "panel.note": "The defaults are version 1.0, adjusted after the first bake. Your changes are saved in this browser.",
     "panel.reset": "Restore v1.0",
-    "oven.note": "Gold band: 25–30 s, check whether it can be turned 180°. Green band: 70–120 s, the expected window for this oven.",
-    "rules.h2": "Version 1.0 rules",
-    "rules.sub": "The bottleneck right now isn't the dough. It's heat calibration and the technique for stretching and topping.",
-    "ing.flour": "Caputo Pizzeria 00 flour",
-    "recipe.balls": "Panetti",
+    "oven.note": "Gold band: at 25–30 s, check whether you can turn it 180°. Green band: 70–120 s, the expected window for this oven.",
+    "rules.h2": "Golden rules",
+    "rules.sub": "If this is your first pizza, remember the first six. They prevent the most common topping and oven mistakes.",
+    "ing.flour": "Caputo 00 Pizzeria flour",
+    "recipe.balls": "Dough balls (panetti)",
     "name": "Neapolitan",
-    "ask.h1": "*Neapolitan* pizza: how much?",
-    "ask.lead": "Two answers and the bench sets itself up for you.",
-    "ask.sub": "3 days · 64% hydration",
-    "cold.frio1.h": "Fridge · overnight",
-    "cold.frio1.p": "The preferment works in the cold. The schedule counts back from bake time.",
-    "cold.frio2.h": "Fridge · a full day",
-    "cold.frio2.p": "The dough balls rest covered. The colder it is, the slower they ferment."
+    "ask.h1": "Your first *Neapolitan* pizza",
+    "ask.lead": "The site works out the amounts and tells you when to start.",
+    "ask.sub": "3 days · 450 °C",
+    "cold.frio1.h": "Done for today",
+    "cold.frio1.p": "The preferment ferments slowly in the cold, building bubbles and flavour.",
+    "cold.frio2.h": "That's it for today",
+    "cold.frio2.p": "The dough balls rest covered, rising slowly and gaining flavour. The colder it is, the slower they ferment.",
+    "plano.h": "3 days, little work",
+    "plano.p": "The dough spends almost all the time in the fridge. Your hands-on work adds up to a little over 2 h, spread across the days."
   },
   "rules": [
-    "Don't raise the hydration yet.",
-    "Don't swap out the Caputo Pizzeria flour.",
-    "Don't over-knead. Use rest and folds.",
+    "Sticky dough during mixing gets no extra flour.",
+    "Watch the dough more than the clock.",
+    "Stretch on semolina, not flour.",
+    "Before launching, check that the pizza slides.",
+    "A topped pizza doesn't wait on the peel.",
+    "Go light on sauce and cheese.",
+    "Don't ball the dough again before stretching.",
+    "Don't use a rolling pin.",
+    "Don't press the rim (cornicione).",
+    "Shake the excess flour off the base.",
+    "Water at the right temperature: the dough leaves the mix at 23–25 °C.",
     "Salt before oil.",
     "Oil always goes in last.",
-    "Sticky dough during mixing gets no extra flour.",
-    "Don't re-ball the dough before stretching.",
-    "Don't use a rolling pin.",
-    "Don't press the cornicione.",
-    "Knock excess flour off the base.",
-    "Light on sauce, light on cheese.",
-    "A topped pizza doesn't wait on the peel.",
-    "Check that it slides before launching.",
-    "Control top and stone separately.",
-    "The first pizza calibrates the session.",
+    "Don't over-knead. Use rest and folds.",
+    "Control the top heat and the stone heat separately.",
     "Let the stone recover between pizzas.",
-    "Watch the dough more than the clock.",
-    "Change one relevant variable at a time.",
-    "Next session: less heat underneath, same recipe.",
-    "Stretch on semolina, not flour.",
-    "Water at the right temperature: the dough leaves the mix at 23–25 °C."
+    "The first pizza is for adjusting the oven.",
+    "Burnt base? Next bake, less heat underneath and the same recipe.",
+    "Change one important thing at a time.",
+    "At first, keep the hydration at 64%.",
+    "Don't swap out the Caputo 00 Pizzeria flour."
   ],
   "glossary": [
     [
+      "panetto",
       "Panetto",
-      "Each individual dough ball. It becomes one pizza. Plural: panetti."
+      "Each ball of dough. It becomes one pizza. Plural: panetti."
     ],
     [
+      "cornicione",
       "Cornicione",
-      "The raised, airy rim. Preserved by pushing the gas from the centre outwards."
+      "The tall, airy rim. It forms when you push the gas from the centre outwards."
     ],
     [
+      "laminacao",
       "Lamination",
       "Stretching the dough into a rectangle on the bench and folding it. No rolling pin."
     ],
     [
+      "leopard",
       "Leopard spotting",
-      "Small dark spots spread across the cornicione. Not the same as charred patches."
+      "Small dark spots spread across the cornicione. Not the same as burnt patches."
     ],
     [
+      "prefermento",
       "Preferment",
-      "Flour, the same weight of water and all the yeast. 100% hydration, close to a poolish."
+      "Flour, the same weight of water and all the yeast, made a day ahead. 100% hydration, close to a poolish."
     ],
     [
+      "semola",
       "Semola rimacinata",
       "Durum wheat semolina milled twice. Used for stretching and on the peel: it doesn't stick and burns less than 00 flour."
+    ],
+    [
+      "pa",
+      "Peel",
+      "The long-handled board that carries the pizza into the oven."
+    ],
+    [
+      "hidratacao",
+      "Hydration",
+      "How much water the dough has compared with the flour. 64% means 64 g of water for every 100 g of flour."
+    ],
+    [
+      "bolear",
+      "Balling",
+      "Shaping dough into a ball, tightening the surface and sealing the base."
+    ],
+    [
+      "gluten",
+      "Gluten",
+      "The network that forms in wet flour. It makes the dough stretchy and holds the gas."
     ]
   ],
   "about": {
@@ -84,7 +112,7 @@
     "siteH": "An open bench notebook",
     "site": [
       "NapoliProtocol is the record of a real process: the pursuit of a true Neapolitan pizza made at home, without a wood-fired oven. Every number in the recipe, every step and every rule came from bakes that were tested, logged and corrected.",
-      "Instead of a fixed recipe, the page works as a tool. You enter the flour or number of pizzas, your fridge temperature and when you want to bake, and it recalculates quantities, schedule and instructions. The tags on each step show what comes from the base recipe, what was adapted and what was learned the hard way.",
+      "Instead of a fixed recipe, the page works as a tool. You enter the number of pizzas, your fridge temperature and when you want to bake, and it recalculates quantities, schedule and instructions. Each step says what it is for, what to do, how to tell it's ready and how to fix what goes wrong.",
       "Created by Jhonathan Sousa. It's an independent project with no sponsorship: the brands mentioned (flour, tomatoes, oven) are simply the ones used in testing."
     ],
     "pizzaEb": "Neapolitan pizza",
@@ -113,6 +141,104 @@
       ]
     ]
   },
+  "plan": [
+    {
+      "day": "Day 1",
+      "ev": 0,
+      "do": "Mix the preferment and put it in the fridge.",
+      "work": "10 min"
+    },
+    {
+      "day": "Day 2",
+      "ev": 2,
+      "do": "Mix the dough, do the folds, add the oil and divide into balls, which go back into the fridge.",
+      "work": "1 h"
+    },
+    {
+      "day": "Day 3",
+      "ev": 4,
+      "do": "Take the dough out, make the sauce, heat the oven and bake.",
+      "work": "~1 h"
+    }
+  ],
+  "kit": {
+    "picks": [
+      {
+        "name": "Caputo 00 Pizzeria flour",
+        "kind": "Italian flour",
+        "qty": "{flour} g",
+        "why": "It's the flour used in the tests that calibrated this recipe."
+      },
+      {
+        "name": "Mutti Pelati tomatoes, 400 g",
+        "kind": "Italian tomatoes",
+        "qty": "{cans} × 400 g",
+        "why": "These are the tomatoes I use for the sauce, just crushed by hand and salted."
+      }
+    ],
+    "buy": [
+      [
+        "Instant dry yeast",
+        "{yeast} g",
+        "or {yeastFresh} g of fresh yeast"
+      ],
+      [
+        "Salt",
+        "",
+        "{salt} g for the dough and {canSalt} g for the sauce"
+      ],
+      [
+        "Extra virgin olive oil",
+        "{oil} g",
+        "plus a drizzle on each pizza"
+      ],
+      [
+        "Fresh mozzarella",
+        "{cheeseTotal} g",
+        "well drained"
+      ],
+      [
+        "Fresh basil",
+        "",
+        "a few leaves per pizza"
+      ],
+      [
+        "Semola rimacinata",
+        "",
+        "for stretching and for the peel"
+      ]
+    ],
+    "tools": [
+      [
+        "0.1 g scale",
+        "the yeast weighs only {yeast} g"
+      ],
+      [
+        "Glass jar with a lid",
+        "for the preferment; glass lets you see the bubbles"
+      ],
+      [
+        "Bowl",
+        "for mixing and folding the dough"
+      ],
+      [
+        "Lidded container",
+        "for the dough balls to ferment in the fridge"
+      ],
+      [
+        "Pizza peel",
+        "for topping and getting the pizza into the oven"
+      ],
+      [
+        "Oven with a baking stone",
+        "the numbers in this recipe are for the BIG HORN electric oven"
+      ],
+      [
+        "Thermometers (optional)",
+        "a kitchen probe for water and dough; infrared for the stone"
+      ]
+    ]
+  },
   "js": {
     "steps": [
       {
@@ -122,18 +248,41 @@
           {
             "id": "s1",
             "t": "Make the preferment",
-            "time": "10 min + 1 h at room temp",
-            "src": [
-              "d",
-              "a"
-            ],
+            "work": "10 min",
+            "wait": "1 h",
+            "goal": "Make the [[preferment|prefermento]], a loose dough that gives the pizza its flavour and strength.",
             "li": [
-              "Dry-mix {pfFlour} g of flour with {yeast} g of instant dry yeast (or {yeastFresh} g of fresh yeast).",
-              "Add {pfWater} g of water and stir into a rough paste with no dry flour left.",
-              "Cover. Leave 1 h at room temperature.",
-              "Refrigerate ({fridge} °C) for about {pfh} h."
+              "Mix {pfFlour} g of flour with {yeast} g of instant dry yeast (or {yeastFresh} g of fresh yeast) while still dry.",
+              "Add {pfWater} g of water.",
+              "Stir into a rough paste with no dry flour left.",
+              "Cover the jar.",
+              "Leave it 1 h at room temperature.",
+              "Put it in the fridge ({fridge} °C) for about {pfh} h."
             ],
-            "tip": "The original recipe calls for 12–16 h at 12 °C. In a colder fridge, the longer time makes up for it. Ready when it's bubbly, has internal structure and shows no sign of collapse. If it has no bubbles yet, leave it out 1–2 h before using; if it has already collapsed, use it right away."
+            "ok": "The next day: lots of bubbles, structure inside and no sign that it has sunk.",
+            "warn": "",
+            "fix": [
+              [
+                "No bubbles yet",
+                "Leave it out of the fridge for 1–2 h before using it."
+              ],
+              [
+                "It has already collapsed",
+                "Use it right away."
+              ],
+              [
+                "Why so long in the fridge",
+                "The original recipe calls for 12–16 h at 12 °C. In a colder fridge, the longer time makes up for it."
+              ]
+            ],
+            "dia": {
+              "id": "jar",
+              "caps": [
+                "Too early: few bubbles",
+                "Ready: full of bubbles, not sunk",
+                "Too late: sunk in the middle"
+              ]
+            }
           }
         ]
       },
@@ -143,76 +292,131 @@
         "items": [
           {
             "id": "s2",
-            "t": "Initial mix",
-            "time": "~10 min + rest",
-            "src": [
-              "a"
-            ],
+            "t": "Mix the dough",
+            "work": "10 min",
+            "wait": "15–20 min",
+            "goal": "Bring together all the flour, water and salt. The oil comes later.",
             "li": [
-              "Use the preferment straight from the fridge, without a long warm-up.",
-              "Dissolve {salt} g of salt in {finWater} g of water at {waterT} °C.",
+              "Take the [[preferment|prefermento]] out of the fridge and use it straight away, with no warm-up.",
+              "Dissolve {salt} g of salt in {finWater} g of water at {waterT} °C.",
               "Add {finFlour} g of flour and the salted water to the preferment.",
-              "Mix until all the flour is hydrated. It doesn't need to be smooth.",
-              "Check the dough at the end of mixing: aim for 23–25 °C. Write it in the bake log.",
-              "Cover and rest. Time develops the gluten for you."
+              "Mix by hand until no dry flour is left.",
+              "Take the dough's temperature and write it in the bake log, on the results screen.",
+              "Cover and let it rest. Time builds the [[gluten|gluten]] for you."
             ],
-            "tip": "The salt goes in with the second part of the flour, always before the oil."
+            "ok": "All the flour is wet and the dough finished mixing at 23–25 °C. It doesn't need to be smooth.",
+            "warn": "Sticky dough is normal at this point. Don't add flour.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s5",
-            "t": "Develop the gluten",
-            "time": "cycles of rest + folds",
-            "src": [
-              "a",
-              "l"
-            ],
+            "t": "Fold the dough",
+            "work": "10 min",
+            "wait": "~1 h",
+            "goal": "Give the dough strength ([[gluten|gluten]]) without kneading.",
             "li": [
-              "Do 3 sets of folds, one every 15–20 min, keeping the dough covered in between. No aggressive kneading.",
-              "Stop when the dough is smooth, rounded, elastic and has surface tension."
+              "Pull one side of the dough up and fold it over the centre.",
+              "Turn the bowl 90°.",
+              "Repeat until all 4 sides are folded.",
+              "Cover and wait 15–20 min.",
+              "Do 3 sets of folds in total."
             ],
-            "tip": "On the first bake, time and rest did most of the work. Don't chase a perfectly smooth dough with non-stop kneading."
+            "ok": "Smooth, rounded, stretchy dough with a taut surface.",
+            "warn": "Don't knead hard.",
+            "fix": [
+              [
+                "The dough isn't smooth yet",
+                "Don't keep kneading to chase perfect smoothness. On the first bake, time and rest did most of the work."
+              ]
+            ],
+            "dia": {
+              "id": "fold",
+              "caps": [
+                "Pull one side up",
+                "Fold over the centre",
+                "Turn 90°",
+                "Repeat on all 4 sides"
+              ]
+            }
           },
           {
             "id": "s6",
-            "t": "Oil last",
-            "time": "~10 min",
-            "src": [
-              "d"
-            ],
+            "t": "Add the oil",
+            "work": "10 min",
+            "wait": "",
+            "goal": "Make the dough tender. The oil goes in last, once the dough is already firm.",
             "li": [
-              "With the dough already structured, add {oil} g of olive oil a little at a time.",
-              "Work it in with pincers and folds until fully absorbed."
+              "Add {oil} g of olive oil a little at a time.",
+              "Pinch: squeeze through the dough between thumb and fingers, several times.",
+              "Fold the dough over itself.",
+              "Keep pinching and folding until the oil disappears."
             ],
-            "tip": "The dough turns slippery and shiny and seems weaker. That's normal. Don't add flour."
+            "ok": "All the oil absorbed, dough glossy.",
+            "warn": "The dough turns slippery and seems weaker. That's normal. Don't add flour.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s7",
-            "t": "Post-oil rest and lamination",
-            "time": "~1 h 30",
-            "src": [
-              "d",
-              "a"
-            ],
+            "t": "Laminate and rest",
+            "work": "15 min",
+            "wait": "~1 h 20",
+            "goal": "Arrange the dough in layers so it becomes strong and even. This is called [[lamination|laminacao]].",
             "li": [
-              "Rest 3–5 min.",
-              "Lamination: gently stretch the dough into a rectangle on the bench and fold it over itself. No rolling pin, no tearing.",
-              "Shape into a ball. Rest 15 min.",
-              "Do gentle folds and rest for about 1 h."
-            ]
+              "Let the dough rest 3–5 min.",
+              "Gently stretch it on the bench into a rectangle.",
+              "Fold it in three and close it into a ball.",
+              "Rest 15 min.",
+              "Do a few gentle folds.",
+              "Rest for about 1 h."
+            ],
+            "ok": "A ball with a smooth surface and no tears.",
+            "warn": "No rolling pin, and don't tear the dough.",
+            "fix": [
+              [
+                "The dough resists or starts to tear",
+                "Stop, wait a few minutes and carry on."
+              ]
+            ],
+            "dia": {
+              "id": "lam",
+              "caps": [
+                "Stretch into a rectangle",
+                "Fold in three",
+                "Close into a ball"
+              ]
+            }
           },
           {
             "id": "s8",
             "t": "Divide and ball",
-            "time": "~15 min",
-            "src": [
-              "d"
-            ],
+            "work": "15 min",
+            "wait": "",
+            "goal": "Make one ball for each pizza. Each one is called a [[panetto|panetto]].",
             "li": [
-              "Divide into {n} dough balls of {per} g (total dough {total} g).",
-              "Ball with surface tension and seal the base well.",
-              "Covered container, in the fridge for about {panh} h."
+              "Divide the dough ({total} g) into {n} pieces of {per} g.",
+              "To [[ball|bolear]] each piece, bring its edges to the centre.",
+              "Turn it seam side down and drag it on the bench until the surface tightens.",
+              "Put the balls in a covered container, with space between them.",
+              "Refrigerate for about {panh} h."
             ],
-            "tip": "Base recipe: 24–36 h at 5 °C. At {fridge} °C fermentation moves faster; judge by appearance."
+            "ok": "Smooth balls with a taut surface and a well sealed base.",
+            "warn": "",
+            "fix": [
+              [
+                "How long in the fridge",
+                "The base recipe calls for 24–36 h at 5 °C. At {fridge} °C fermentation moves faster, so judge by how it looks."
+              ]
+            ],
+            "dia": {
+              "id": "ball",
+              "caps": [
+                "Bring the edges to the centre",
+                "Turn it seam side down",
+                "Drag on the bench until taut"
+              ]
+            }
           }
         ]
       },
@@ -222,101 +426,176 @@
         "items": [
           {
             "id": "s9",
-            "t": "Temper the dough balls",
-            "time": "~{outh} h out",
-            "src": [
-              "d",
-              "l"
-            ],
+            "t": "Take the dough out of the fridge",
+            "work": "almost no time",
+            "wait": "~{outh} h",
+            "goal": "Let the [[panetti|panetto]] come to room temperature so they stretch without tearing.",
             "li": [
-              "Take them out of the fridge about {outh} h before baking (with the room at {room} °C; warmer means less time).",
-              "Ready when: risen, lots of small bubbles and a few bigger ones, airy sides, holds its shape, no collapse, relaxed.",
-              "In a 1 L tub, the reference is the dough reaching halfway."
+              "Take them out of the fridge about {outh} h before baking (with the room at {room} °C).",
+              "Keep them covered.",
+              "While you wait, make the sauce (step 08) and turn the oven on (step 09) at the set time."
             ],
-            "tip": "warn|Don't re-ball. It knocks out the fermentation gas."
+            "ok": "Risen, lots of small bubbles and a few bigger ones, airy sides, holds its shape, not sunk and relaxed. In a 1 L tub, the dough reaches halfway.",
+            "warn": "Don't ball it again. That knocks out the fermentation gas.",
+            "fix": [
+              [
+                "It's warmer than usual",
+                "With more heat, leave it out for less time."
+              ]
+            ],
+            "dia": {
+              "id": "proof",
+              "caps": [
+                "Too early: firm and small",
+                "Ready: risen, full of bubbles",
+                "Too late: sunk and spread out"
+              ]
+            }
           },
           {
             "id": "s10",
-            "t": "Prepare sauce and cheese",
-            "time": "~15 min",
-            "src": [
-              "l"
-            ],
+            "t": "Prepare the sauce and cheese",
+            "work": "15 min",
+            "wait": "",
+            "goal": "Get the toppings ready while the dough warms up.",
             "li": [
-              "Crush {cans} can(s) of peeled tomatoes by hand (no blender, no cooking).",
-              "Season with 4–5 g of salt per can. No sugar.",
-              "Cut {cheeseTotal} g of mozzarella into small pieces and let it drain."
-            ]
+              "Crush the peeled tomatoes by hand ({cans} × 400 g can).",
+              "Season with 4–5 g of salt per can ({canSalt} g in total).",
+              "Cut {cheeseTotal} g of mozzarella into small pieces.",
+              "Let the cheese drain."
+            ],
+            "ok": "A rustic sauce with no big chunks, and cheese with no water pooling.",
+            "warn": "No blender, no cooking and no sugar.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s11",
-            "t": "Preheat the BIG HORN",
-            "time": "30–40 min",
-            "src": [
-              "l"
-            ],
+            "t": "Preheat the oven",
+            "work": "almost no time",
+            "wait": "30–40 min",
+            "goal": "Get the stone properly hot. The numbers below are for the BIG HORN electric oven, with separate top and bottom elements.",
             "li": [
-              "Top element at {top} °C, bottom element at {bottom} °C.",
-              "If you have an infrared thermometer, measure the centre of the stone and note it in the bake log."
+              "Turn the oven on.",
+              "Set the top element to {top} °C.",
+              "Set the bottom element to {bottom} °C.",
+              "Wait 30–40 min.",
+              "If you have an infrared thermometer, measure the centre of the stone and write it in the bake log, on the results screen."
             ],
-            "tip": "warn|On the first bake (bottom ~390–410 °C) the base charred before the top was done. That's why the bottom was lowered."
+            "ok": "30–40 min have passed and the oven has reached the set temperatures.",
+            "warn": "Don't overdo the bottom heat: on the first bake, with the bottom element at ~390–410 °C, the base charred before the top was done.",
+            "fix": [
+              [
+                "I only have a kitchen oven",
+                "Use a stone or steel on the highest shelf, heat the oven at maximum for 45–60 min and switch on the grill when you launch. Bake 4–7 min; the pizza comes out crispier. This is outside what this protocol has calibrated."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s12",
             "t": "Stretch the dough",
-            "time": "~1 min per pizza",
-            "src": [
-              "l"
-            ],
+            "work": "~1 min",
+            "wait": "",
+            "goal": "Shape the disc while keeping the gas in the rim, the [[cornicione|cornicione]].",
             "li": [
-              "One panetto at a time. Use durum semolina (rimacinata) on the bench, not flour: it burns less on the stone.",
-              "Press from the centre outwards with your fingertips, pushing the gas towards the rim.",
+              "Spread [[semolina|semola]] on the bench, not flour: it burns less on the stone.",
+              "Take one [[panetto|panetto]] at a time.",
+              "Press from the centre outwards with your fingertips, pushing the gas to the rim.",
               "Leave a 1–1.5 cm rim unpressed.",
-              "Finish by hand to ~30–32 cm. No rolling pin."
+              "Stretch it by hand to ~30–32 cm.",
+              "Shake the excess semolina off the base."
             ],
-            "tip": "warn|Knock the excess off the base: loose semolina or flour on the stone burns and turns bitter. Lesson from the first bake: a 2 cm rim made the cornicione too thick."
+            "ok": "A ~30–32 cm disc with a rim full of air.",
+            "warn": "No rolling pin. Loose semolina or flour on the stone burns and turns bitter.",
+            "fix": [
+              [
+                "The rim came out too thick",
+                "Leave no more than 1.5 cm unpressed. On the first bake, 2 cm was too thick."
+              ],
+              [
+                "The dough springs back",
+                "Wait a moment and stretch again."
+              ]
+            ],
+            "dia": {
+              "id": "open",
+              "caps": [
+                "Press from the centre outwards",
+                "Leave a 1–1.5 cm rim",
+                "Stretch to 30–32 cm"
+              ]
+            }
           },
           {
             "id": "s13",
-            "t": "Top and launch",
-            "time": "30–60 s on the peel",
-            "src": [
-              "l"
-            ],
+            "t": "Top the pizza",
+            "work": "30–60 s",
+            "wait": "",
+            "goal": "Top the dough and get it into the oven while it still moves freely on the [[peel|pa]].",
             "li": [
-              "{sauce} g of sauce, {cheese} g of mozzarella spaced out, basil and a drizzle of olive oil.",
-              "Leave patches of tomato showing.",
-              "Before launching, give it a small sideways shake: the whole pizza must slide.",
-              "Prosciutto and rocket go on after the oven."
-            ]
+              "Dust the peel with [[semolina|semola]] and move the disc onto it.",
+              "Spread {sauce} g of sauce, leaving patches of tomato to show after the cheese goes on.",
+              "Scatter {cheese} g of mozzarella, spaced out.",
+              "Add basil and a drizzle of olive oil.",
+              "Give the peel a gentle shake: the whole pizza must slide.",
+              "Touch the tip of the peel to the back of the stone and pull it out in one short move."
+            ],
+            "ok": "The whole pizza slides on the peel and you can still see tomato.",
+            "warn": "Top it within 30–60 s: a topped pizza doesn't wait on the peel. Prosciutto and rocket go on only after the oven.",
+            "fix": [
+              [
+                "The pizza is stuck to the peel",
+                "Lift the edge, throw some semolina underneath and give it short shakes."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s14",
             "t": "Bake and turn",
-            "time": "70–120 s",
-            "src": [
-              "l"
-            ],
+            "work": "70–120 s",
+            "wait": "3–5 min",
+            "goal": "Bake evenly. The first pizza is for adjusting the oven: use the diagnosis on the results screen.",
             "li": [
-              "At 25–30 s, check whether it has enough structure to turn 180°.",
-              "Then make small turns until the colour is even.",
-              "The first pizza calibrates the oven. Use the diagnosis below.",
-              "Between pizzas, let the stone recover: 3–5 min, or until it is back to the temperature measured at preheat."
+              "At 25–30 s, check whether the base has set.",
+              "If it has, turn the pizza 180°.",
+              "Then turn it little by little until the colour is even.",
+              "Take it out, usually between 70 and 120 s.",
+              "Before the next one, let the stone recover: 3–5 min, or until it is back to the preheat temperature."
             ],
-            "tip": "Look for small dark spots spread across the cornicione, not black patches."
+            "ok": "Small dark spots spread across the [[cornicione|cornicione]], no black patches.",
+            "warn": "",
+            "fix": [
+              [
+                "Base burns before the top",
+                "Lower the bottom element."
+              ],
+              [
+                "Everything is pale",
+                "Add heat or time. Check that the stone has recovered and that the preheat reached 30–40 min."
+              ],
+              [
+                "Black spots and a bitter taste",
+                "Probably loose flour on the base. Shake off the excess before launching and clean the stone."
+              ]
+            ],
+            "dia": {
+              "id": "turn",
+              "caps": [
+                "Launch the pizza onto the stone",
+                "25–30 s: turn 180°",
+                "70–120 s: done"
+              ]
+            }
           }
         ]
       }
     ],
-    "src": {
-      "d": "Base recipe",
-      "a": "Adapted",
-      "l": "1st bake lesson"
-    },
     "warn": {
-      "hyd": "Hydration differs from 64%. Version 1.0 recommends not changing it yet.",
+      "hyd": "Hydration differs from 64%. For your first pizza, stay at 64%.",
       "per": "Dough balls of {per} g are outside the 260–280 g range. See the alternative or adjust the flour.",
-      "bottom": "A bottom element above 390 °C burned the base on the first bake."
+      "bottom": "With the bottom element above 390 °C, the base burned on the first bake."
     },
     "diag": [
       [
@@ -353,18 +632,18 @@
       ],
       [
         "Black spots with a bitter taste",
-        "Probably loose flour on the base. Knock off the excess before launching and clean the stone."
+        "Probably loose flour on the base. Shake off the excess before launching and clean the stone."
       ]
     ],
     "ld": {
       "name": "Homemade Neapolitan pizza with preferment (3-day protocol)",
-      "description": "Neapolitan pizza recipe with Caputo Pizzeria 00 flour, a preferment, 64% hydration and long cold fermentation, with a 3-day schedule and oven guide.",
+      "description": "Neapolitan pizza recipe with Caputo 00 Pizzeria flour, a preferment, 64% hydration and long cold fermentation, with a 3-day schedule and oven guide.",
       "yield": "{n} pizzas, 30–32 cm",
       "category": "Pizza",
       "cuisine": "Italian (Neapolitan)",
-      "keywords": "neapolitan pizza, neapolitan pizza recipe, neapolitan pizza dough, pizza napoletana, preferment, poolish, homemade pizza, Caputo Pizzeria",
+      "keywords": "neapolitan pizza, neapolitan pizza recipe, neapolitan pizza dough, pizza napoletana, preferment, poolish, homemade pizza, Caputo 00 Pizzeria, Mutti Pelati tomatoes",
       "toppings": [
-        "{sauce} g crushed peeled tomatoes with salt",
+        "{sauce} g crushed Mutti Pelati tomatoes with salt",
         "{cheese} g mozzarella",
         "Fresh basil leaves",
         "Extra virgin olive oil to taste"
@@ -381,34 +660,34 @@
           "{pfh} h at {fridge} °C."
         ],
         [
-          "Final mix",
+          "Mix the dough",
           "Steps 02–05. About 2 h 30 of work broken up by rests."
         ],
         [
           "Divide, ball and refrigerate",
-          "Step 06. {panh} h in the fridge."
+          "Step 06. Then {panh} h in the fridge."
         ],
         [
-          "Take out the dough balls",
-          "Step 07. Check the proof; make the sauce and cheese meanwhile."
+          "Take the dough out of the fridge",
+          "Step 07. Check the proof and, while you wait, prepare the sauce and cheese (step 08)."
         ],
         [
           "Turn on the oven",
-          "Step 09. {top} °C / {bottom} °C."
+          "Step 09. {top} °C top, {bottom} °C bottom."
         ],
         [
           "Bake",
-          "Steps 10–12. The first pizza calibrates."
+          "Steps 10–12. The first pizza calibrates the oven."
         ]
       ],
-      "past": "<b>Start is in the past.</b> To bake at that time, the preferment should already have been started. Push the bake back or shorten the fridge times.",
-      "over36": "<b>Dough balls over 36 h.</b> That's beyond the base recipe's maximum."
+      "past": "<b>Start is in the past.</b> To bake at that time, the preferment should already have been started. Bake later or shorten the fridge times.",
+      "over36": "<b>Dough balls over 36 h in the fridge.</b> That's beyond the base recipe's maximum."
     },
     "timer": {
       "msg": [
         "Let the base set.",
-        "Check: can you turn it 180° yet?",
-        "Turn according to colour. Watch the cornicione.",
+        "Check whether you can turn it 180°.",
+        "Turn according to colour. Watch the rim.",
         "Done window. Check base and top.",
         "Past 120 s. If it's still pale, it needs more heat."
       ]

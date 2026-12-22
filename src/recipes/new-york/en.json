@@ -15,63 +15,192 @@
     "name": "New York",
     "panel.note": "Defaults = version 0.1, consolidated from classic recipes and not yet tested. Your values are saved in this browser.",
     "panel.reset": "Restore v0.1",
-    "recipe.sub": "Total dough quantities. Straight dough: every ingredient goes into the same mix.",
+    "recipe.sub": "Total dough quantities. Every ingredient goes into the same mix.",
     "recipe.balls": "Dough balls",
     "ing.flour": "Strong flour (Caputo Manitoba Oro)",
     "oven.note": "Gold band: 1–1.5 min, time for the first turn. Green band: 5–7 min, the expected window.",
-    "rules.h2": "Version 0.1 rules",
-    "rules.sub": "A starting point with no bakes yet. After the first test, these rules become lessons.",
+    "rules.h2": "What matters most",
+    "rules.sub": "Recipe v0.1, not baked yet. It is a starting point and will change after the first test.",
     "sched.panh": "Dough balls in fridge",
-    "ask.h1": "*New York* pizza: how much?",
-    "ask.lead": "Two answers and the bench sets itself up for you.",
-    "ask.sub": "36 h in the fridge · 63% hydration",
-    "cold.frio.h": "Fridge · a day and a half",
-    "cold.frio.p": "The dough balls rest covered while the dough matures in the cold."
+    "ask.h1": "Your first *New York* pizza",
+    "ask.lead": "The site works out the amounts and tells you when to start.",
+    "ask.sub": "36 h cold · 350 °C",
+    "cold.frio.h": "That's it for today",
+    "cold.frio.p": "The dough balls stay covered in the fridge and mature on their own.",
+    "plano.h": "Little work, long chill",
+    "plano.p": "The dough spends almost all of its time on its own in the fridge. Your hands-on work adds up to about 1 h 30."
   },
   "rules": [
     "Use strong flour, 13% protein or more.",
-    "Cold water: the dough will spend a day and a half in the fridge.",
-    "Knead properly: New York dough needs strong gluten.",
-    "Oil only after the first knead.",
-    "Little yeast: the fridge does the work.",
-    "Take the dough out 2 h before baking.",
-    "Cold dough won't stretch: wait.",
-    "No rolling pin: stretch with hands and knuckles.",
-    "Raw, smooth, thick sauce.",
-    "Low-moisture mozzarella, shredded.",
-    "Cheese almost to the edge.",
-    "A gentler oven than for Neapolitan.",
+    "Take the dough out of the fridge 2 h ahead. Cold dough won't stretch.",
+    "Before launching, check that the whole pizza slides on the peel.",
+    "Knead until the dough passes the windowpane test.",
+    "Use cold water: the dough will spend a day and a half in the fridge.",
+    "Use low-moisture mozzarella, shredded.",
+    "Add the oil only after the first knead.",
+    "Use little yeast: the fridge does the work.",
+    "No rolling pin: stretch with your hands and knuckles.",
+    "Keep the sauce raw, smooth and thick.",
+    "Spread the cheese almost to the edge.",
+    "Bake with gentler heat than for Neapolitan.",
     "Turn the pizza every minute.",
     "Finish with Parmesan, oregano and chili flakes.",
-    "The slice must fold without cracking.",
-    "Change one variable at a time."
+    "Check the slice: it should fold without cracking.",
+    "Change one thing at a time."
   ],
   "glossary": [
     [
+      "forte",
       "Strong flour",
       "Flour with 13–15% protein (like Caputo Manitoba Oro). It builds more gluten and gives New York pizza its chew."
     ],
     [
+      "frio",
       "Cold ferment",
       "Leaving the dough balls 1 to 3 days in the fridge. The yeast works slowly and the dough gains flavour and stretch."
     ],
     [
+      "janela",
       "Windowpane test",
       "Stretching a piece of dough into a thin membrane without tearing. A sign the gluten is ready."
     ],
     [
+      "mucarela",
       "Low-moisture mozzarella",
       "The firm block mozzarella you shred. It melts without releasing water, unlike fresh mozzarella."
     ],
     [
+      "fold",
       "The fold",
       "Folding the slice lengthwise to eat it on the go, the New York way."
     ],
     [
+      "semola",
       "Semolina",
-      "Coarse durum wheat flour dusted on the peel. It acts like ball bearings so the pizza slides."
+      "Coarse durum wheat flour used on the peel. It helps the pizza slide."
+    ],
+    [
+      "gluten",
+      "Gluten",
+      "The stretchy web that forms when flour is wetted and kneaded. It holds gas and gives chew."
+    ],
+    [
+      "pa",
+      "Peel",
+      "The flat board with a handle that takes the pizza into the oven and out."
+    ],
+    [
+      "bolear",
+      "Balling",
+      "Shaping the dough into a ball, tightening the surface and sealing the base."
     ]
   ],
+  "plan": [
+    {
+      "day": "Day 1",
+      "ev": 0,
+      "do": "Mix, knead, shape the balls and put them in the fridge.",
+      "work": "45 min"
+    },
+    {
+      "day": "Day 3",
+      "ev": 2,
+      "do": "Take out the balls, make the sauce, heat the oven and bake.",
+      "work": "45 min"
+    }
+  ],
+  "kit": {
+    "picks": [
+      {
+        "name": "Mutti Pelati tomatoes, 400 g",
+        "kind": "Italian tomatoes",
+        "qty": "{cans} × 400 g",
+        "why": "These are the Italian tomatoes I use and recommend: just blend briefly and season, no cooking."
+      }
+    ],
+    "buy": [
+      [
+        "Strong flour (Caputo Manitoba Oro)",
+        "{flour} g",
+        "13% protein or more"
+      ],
+      [
+        "Instant dry yeast",
+        "{yeast} g",
+        ""
+      ],
+      [
+        "Sugar",
+        "{sugar} g",
+        ""
+      ],
+      [
+        "Salt",
+        "{salt} g",
+        "for the dough; the sauce takes another 4–5 g per can"
+      ],
+      [
+        "Olive oil",
+        "{oil} g",
+        ""
+      ],
+      [
+        "Low-moisture mozzarella",
+        "{cheeseTotal} g",
+        "the firm block kind"
+      ],
+      [
+        "Parmesan",
+        "",
+        "for finishing"
+      ],
+      [
+        "Dried oregano",
+        "",
+        "for the sauce and for finishing"
+      ],
+      [
+        "Chili flakes",
+        "",
+        "for finishing"
+      ],
+      [
+        "Semolina",
+        "",
+        "for the peel"
+      ]
+    ],
+    "tools": [
+      [
+        "0.1 g scale",
+        "the yeast weighs only {yeast} g"
+      ],
+      [
+        "Bowl",
+        "for mixing and the first rest"
+      ],
+      [
+        "Individual tubs with lids",
+        "one per dough ball"
+      ],
+      [
+        "Peel",
+        "takes the pizza to the oven"
+      ],
+      [
+        "Oven with a stone",
+        "the stone bakes the base"
+      ],
+      [
+        "Wire rack",
+        "keeps the base from going soft"
+      ],
+      [
+        "Infrared thermometer",
+        "optional, reads the stone"
+      ]
+    ]
+  },
   "about": {
     "h2": "About New York Pizza",
     "sub": "Where this recipe comes from and what defines New York pizza.",
@@ -109,40 +238,35 @@
     ]
   },
   "js": {
-    "src": {
-      "d": "Classic NY",
-      "a": "Adapted",
-      "l": "Lesson"
-    },
     "sched": {
       "ev": [
         [
           "Mix and knead",
-          "Steps 01–04. About 2 h, including a 1 h rest at room temperature."
+          "Steps 01–04. About 2 h, including a 1 h rest out of the fridge."
         ],
         [
           "Ball and refrigerate",
           "Step 05. {panh} h at {fridge} °C."
         ],
         [
-          "Take out the dough balls",
-          "Step 06. Make the sauce and cheese meanwhile."
+          "Take the balls out of the fridge",
+          "Steps 06–07. While they wait, make the sauce and cheese."
         ],
         [
           "Turn on the oven",
-          "Step 08. {top} °C / {bottom} °C."
+          "Step 08. {top} °C top, {bottom} °C bottom."
         ],
         [
           "Bake",
           "Steps 09–12. 5–7 min per pizza."
         ]
       ],
-      "past": "<b>Start is in the past.</b> To bake at that time, the dough should already have been made. Push the bake back or shorten the fridge time.",
+      "past": "<b>The start time has passed.</b> To bake then, the dough should already be made. Set a later bake or shorten the fridge time.",
       "over36": "<b>More than 72 h in the fridge.</b> The dough tends to turn sour and weak."
     },
     "warn": {
-      "hyd": "Hydration differs from 63%. For version 0.1, start with the defaults.",
-      "per": "Dough balls of {per} g are outside the 280–320 g range for the BIG HORN stone. See the alternative or adjust the flour.",
+      "hyd": "Hydration differs from 63%. The first time, use the v0.1 defaults.",
+      "per": "Dough balls of {per} g are outside the 280–320 g range for the BIG HORN stone. See the alternative or change the ball weight.",
       "bottom": "A bottom element above 330 °C tends to burn the base before the cheese browns."
     },
     "timer": {
@@ -150,46 +274,46 @@
         "Let the base set.",
         "First turn: rotate 90–180°.",
         "Turn every ~1 min. Watch the rim and the cheese.",
-        "Done window. Check the base and the browned cheese.",
+        "Time to check. Look at the base and the browned cheese.",
         "Past 7 min. If it's still pale, it needs more heat."
       ]
     },
     "diag": [
       [
-        "Base burns before the cheese browns",
+        "The base burns before the cheese browns",
         "Lower the bottom element.",
         "bottom",
         -10
       ],
       [
-        "Base pale and soft",
+        "The base stays pale and soft",
         "Raise the bottom element.",
         "bottom",
         10
       ],
       [
-        "Cheese white, no browned spots",
+        "The cheese stays white, with no browned spots",
         "Raise the top element.",
         "top",
         10
       ],
       [
-        "Cheese burns or gets very oily",
+        "The cheese burns or gets very oily",
         "Lower the top element.",
         "top",
         -10
       ],
       [
-        "Rim hard and dry",
+        "The rim is hard and dry",
         "Bake faster with a little more heat, or raise the oil to 3%."
       ],
       [
-        "Slice cracks when folded",
+        "The slice cracks when folded",
         "Overbaked or stretched too thin. Pull it earlier or stretch a little less."
       ],
       [
-        "Wet centre",
-        "Less sauce, low-moisture mozzarella and a well-heated stone before launching."
+        "The centre is wet",
+        "Use less sauce, low-moisture mozzarella and heat the stone well before launching."
       ]
     ],
     "steps": [
@@ -200,71 +324,132 @@
           {
             "id": "s1",
             "t": "Mix the dough",
-            "time": "~10 min + 20 min rest",
-            "src": [
-              "d",
-              "a"
-            ],
+            "work": "10 min",
+            "wait": "20 min",
+            "goal": "Bring everything into one dough. The rest hydrates the flour and shortens the kneading.",
             "li": [
-              "Dry-mix {flour} g of flour, {yeast} g of instant dry yeast (or {yeastFresh} g of fresh, dissolved in the water) and {sugar} g of sugar.",
+              "In a bowl, mix {flour} g of [[strong flour|forte]], {yeast} g of instant dry yeast and {sugar} g of sugar.",
               "Dissolve {salt} g of salt in {water} g of cold water (10–15 °C).",
-              "Pour the water into the flour and mix until no dry flour is left.",
-              "Cover and rest 20 min. The flour hydrates and the kneading gets shorter."
+              "Pour the water into the flour.",
+              "Mix until no dry flour is left.",
+              "Cover and wait 20 min."
             ],
-            "tip": "Cold water holds the fermentation back: the dough still has a day and a half in the fridge ahead."
+            "ok": "There is no dry flour at the bottom of the bowl.",
+            "warn": "Don't use warm water: the dough still has a long time in the [[fridge|frio]] ahead.",
+            "fix": [
+              [
+                "I only have fresh yeast",
+                "Use {yeastFresh} g and dissolve it in the water."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s3",
             "t": "Knead",
-            "time": "~8 min",
-            "src": [
-              "d"
-            ],
+            "work": "8 min",
+            "wait": "",
+            "goal": "Start building [[gluten|gluten]], the web that gives the dough strength.",
             "li": [
-              "Knead 5–6 min on the bench with no extra flour: push with the heel of your hand, fold and give a quarter turn.",
-              "Stop when the dough has come together and is starting to turn smooth. The oil goes in now, not before: fat gets in the way of gluten."
-            ]
+              "Move the dough to the counter, with no extra flour.",
+              "Push with the heel of your hand.",
+              "Fold the dough over itself.",
+              "Give it a quarter turn.",
+              "Repeat for 5–6 min."
+            ],
+            "ok": "The dough has come together and is starting to turn smooth.",
+            "warn": "Don't add the oil yet: fat gets in the way of [[gluten|gluten]].",
+            "fix": [
+              [
+                "The dough sticks to the counter",
+                "Keep kneading, with no extra flour."
+              ]
+            ],
+            "dia": {
+              "id": "knead",
+              "caps": [
+                "Push with the heel",
+                "Fold the dough",
+                "Give a quarter turn"
+              ]
+            }
           },
           {
             "id": "s2",
             "t": "Add the oil and finish kneading",
-            "time": "~10 min",
-            "src": [
-              "a"
-            ],
+            "work": "10 min",
+            "wait": "",
+            "goal": "Make the [[gluten|gluten]] strong. It is what lets the slice fold and gives it chew.",
             "li": [
-              "Add {oil} g of olive oil a little at a time and work it in with pincers and folds until the dough absorbs it all and stops slipping.",
-              "Knead 3–5 min more, until the dough is smooth and elastic.",
-              "Windowpane test: stretch a piece into a thin membrane. If it tears right away, knead a little more."
+              "Add {oil} g of olive oil a little at a time.",
+              "Pinch it in with your fingers and fold.",
+              "Keep going until the dough absorbs it all and stops slipping.",
+              "Knead 3–5 min more.",
+              "Do the [[windowpane test|janela]] with a small piece."
             ],
-            "tip": "New York dough needs more gluten than Neapolitan. That's what makes the slice foldable and chewy."
+            "ok": "The dough is smooth, elastic and stretches thin without tearing right away.",
+            "warn": "",
+            "fix": [
+              [
+                "It tears right away in the test",
+                "Knead a little more and test again."
+              ]
+            ],
+            "dia": {
+              "id": "window",
+              "caps": [
+                "Tears: knead more",
+                "Thin membrane: ready"
+              ]
+            }
           },
           {
             "id": "s4",
             "t": "First rest",
-            "time": "~1 h",
-            "src": [
-              "d"
-            ],
+            "work": "a few min",
+            "wait": "1 h",
+            "goal": "Let the dough relax before dividing.",
             "li": [
-              "Shape into a ball, place it in a lightly oiled bowl and cover.",
-              "Leave 1 h at room temperature. It should rise only a little."
-            ]
+              "Shape it into a ball.",
+              "Place it in a lightly oiled bowl.",
+              "Cover.",
+              "Leave it 1 h out of the fridge."
+            ],
+            "ok": "The dough has risen only a little. That is expected.",
+            "warn": "",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s5",
-            "t": "Divide, ball and refrigerate",
-            "time": "~15 min",
-            "src": [
-              "d",
-              "a"
-            ],
+            "t": "Divide, ball and chill",
+            "work": "15 min",
+            "wait": "{panh} h",
+            "goal": "Make one ball per pizza and let flavour build in the [[fridge|frio]].",
             "li": [
-              "Divide into {n} dough balls of {per} g (total dough {total} g).",
-              "Ball with surface tension and seal the base well.",
-              "Individual lightly oiled tubs, covered, in the fridge for about {panh} h."
+              "Divide into {n} balls of {per} g (total dough {total} g).",
+              "[[Ball|bolear]] each one: bring the edges to the centre.",
+              "Turn it seam side down.",
+              "Drag it on the counter until the surface tightens.",
+              "Put each ball in a lightly oiled tub and cover.",
+              "Refrigerate for about {panh} h."
             ],
-            "tip": "At {fridge} °C fermentation moves faster than at the 3–4 °C of American recipes, which is why the yeast is low. If your fridge is colder, go up to 0.3%."
+            "ok": "The surface is smooth and tight, with the base well sealed.",
+            "warn": "",
+            "fix": [
+              [
+                "My fridge is colder than {fridge} °C",
+                "Raise the yeast to 0.3%. It is low because at {fridge} °C dough ferments faster than at the 3–4 °C of American recipes."
+              ]
+            ],
+            "dia": {
+              "id": "ball",
+              "caps": [
+                "Bring the edges to the centre",
+                "Turn it seam side down",
+                "Drag until tight"
+              ]
+            }
           }
         ]
       },
@@ -274,100 +459,160 @@
         "items": [
           {
             "id": "s6",
-            "t": "Temper the dough balls",
-            "time": "~{outh} h out",
-            "src": [
-              "d"
-            ],
+            "t": "Take the balls out of the fridge",
+            "work": "a few min",
+            "wait": "{outh} h",
+            "goal": "Soften the dough so it stretches without tearing.",
             "li": [
-              "Take them out of the fridge about {outh} h before baking, still in the covered tub.",
-              "Ready when: relaxed, slightly puffy, bubbles on the sides and soft to the touch."
+              "Take the tubs out of the fridge about {outh} h before baking.",
+              "Leave the balls covered, in their tubs."
             ],
-            "tip": "warn|Cold dough won't stretch: it shrinks and tears. Give it the full time out."
+            "ok": "The dough is relaxed, slightly puffy, soft and has bubbles on the sides.",
+            "warn": "Cold dough won't stretch: it shrinks and tears. Give it the full time.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s7",
             "t": "Prepare sauce and cheese",
-            "time": "~15 min",
-            "src": [
-              "d"
-            ],
+            "work": "15 min",
+            "wait": "",
+            "goal": "Have everything ready before you stretch the dough.",
             "li": [
-              "Briefly blend or pass through a food mill {cans} can(s) of peeled tomatoes: a smooth, thick, uncooked sauce.",
-              "Season with 4–5 g of salt per can and 1 teaspoon of dried oregano. Optional: a pinch of sugar and 1 grated garlic clove.",
-              "Coarsely shred {cheeseTotal} g of low-moisture mozzarella (the firm block kind).",
-              "Set aside grated Parmesan, oregano and chili flakes for finishing."
+              "Briefly blend or food-mill the peeled tomatoes ({cans} × 400 g can), with no cooking.",
+              "Season with 4–5 g of salt per can and 1 teaspoon of dried oregano.",
+              "If you like, add a pinch of sugar and 1 grated garlic clove.",
+              "Coarsely shred {cheeseTotal} g of [[low-moisture mozzarella|mucarela]].",
+              "Set aside grated Parmesan, oregano and chili flakes for the end."
             ],
-            "tip": "Fresh mozzarella releases too much water for the longer New York bake."
+            "ok": "The sauce is smooth and thick.",
+            "warn": "Don't use fresh mozzarella: it releases too much water in this pizza's bake.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s8",
-            "t": "Preheat the BIG HORN",
-            "time": "30–40 min",
-            "src": [
-              "a"
-            ],
+            "t": "Preheat the oven",
+            "work": "a few min",
+            "wait": "30–40 min",
+            "goal": "Heat the stone well, since it bakes the base.",
             "li": [
-              "Top element at {top} °C, bottom element at {bottom} °C.",
-              "If you have an infrared thermometer, measure the centre of the stone: the target is ~290–320 °C."
+              "Set the top element to {top} °C.",
+              "Set the bottom element to {bottom} °C.",
+              "Wait 30 to 40 min.",
+              "If you have an infrared thermometer, measure the centre of the stone."
             ],
-            "tip": "warn|Starting values, not yet tested in this oven. Use the diagnosis below to calibrate."
+            "ok": "The centre of the stone reads about 290–320 °C. With no thermometer, wait the full time.",
+            "warn": "These values are for the BIG HORN electric oven and have not been tested in it yet.",
+            "fix": [
+              [
+                "The first pizza didn't bake well",
+                "Use the diagnosis at the end to adjust the heat."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s9",
             "t": "Stretch the dough",
-            "time": "~2 min per pizza",
-            "src": [
-              "d"
-            ],
+            "work": "2 min",
+            "wait": "",
+            "goal": "Make a thin disc with no rolling pin.",
             "li": [
-              "Flour the dough ball well on both sides.",
+              "Flour the ball well on both sides.",
               "Press the centre with your fingertips, leaving about a 1 cm rim.",
-              "Lift the dough and stretch it over your knuckles, rotating, to ~30–32 cm.",
-              "The disc ends up thin and even, with an almost translucent centre."
+              "Lift the dough onto your knuckles.",
+              "Stretch it, rotating, to ~30–32 cm."
             ],
-            "tip": "No rolling pin. If the dough springs back, rest it 5–10 min and continue."
+            "ok": "The disc is thin and even, with an almost translucent centre.",
+            "warn": "Don't use a rolling pin.",
+            "fix": [
+              [
+                "The dough springs back",
+                "Rest it 5–10 min and continue."
+              ]
+            ],
+            "dia": {
+              "id": "knuckles",
+              "caps": [
+                "Press the centre, leave 1 cm",
+                "Stretch over your knuckles"
+              ]
+            }
           },
           {
             "id": "s10",
             "t": "Top and launch",
-            "time": "~1 min on the peel",
-            "src": [
-              "d"
-            ],
+            "work": "1 min",
+            "wait": "",
+            "goal": "Top the disc and get it onto the stone.",
             "li": [
-              "Dust the peel with semolina and lay the disc on it.",
-              "Spread {sauce} g of sauce in a thin layer, up to ~1 cm from the edge.",
+              "Dust the [[peel|pa]] with [[semolina|semola]] and lay the disc on it.",
+              "Spread {sauce} g of sauce thinly, up to ~1 cm from the edge.",
               "Cover with {cheese} g of shredded mozzarella, almost to the edge.",
-              "Give it a short sideways shake: the whole pizza must slide."
-            ]
+              "Shake the peel gently from side to side.",
+              "Slide the pizza onto the stone."
+            ],
+            "ok": "The whole pizza slides on the peel.",
+            "warn": "",
+            "fix": [
+              [
+                "The pizza won't slide",
+                "Lift the edge and throw more semolina underneath."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s11",
             "t": "Bake and turn",
-            "time": "5–7 min",
-            "src": [
-              "a"
-            ],
+            "work": "5–7 min",
+            "wait": "",
+            "goal": "Bake evenly: crisp underneath, pliable on top. The oven runs gentler than for Neapolitan.",
             "li": [
-              "Turn 90–180° every ~1 min for an even bake.",
-              "Done when: cheese melted with browned spots and a golden rim.",
-              "Lift the edge with the peel: the base should be firm and spotted, not pale."
+              "Turn 90–180° between 1 and 1.5 min.",
+              "Keep turning every ~1 min.",
+              "Lift the edge with the [[peel|pa]] and check the base.",
+              "Take it out between 5 and 7 min."
             ],
-            "tip": "New York pizza bakes slower and cooler than Neapolitan: crisp underneath, pliable on top."
+            "ok": "Cheese with browned spots, a golden rim and a firm, spotted base.",
+            "warn": "",
+            "fix": [
+              [
+                "Past 7 min and still pale",
+                "It needs more heat. Adjust using the diagnosis at the end."
+              ]
+            ],
+            "dia": {
+              "id": "turn",
+              "caps": [
+                "Launched: start counting",
+                "1–1.5 min: first turn",
+                "5–7 min: done"
+              ]
+            }
           },
           {
             "id": "s12",
             "t": "Finish and slice",
-            "time": "~2 min",
-            "src": [
-              "d"
-            ],
+            "work": "2 min",
+            "wait": "1–2 min",
+            "goal": "Keep the base firm and season before eating.",
             "li": [
-              "Rest 1–2 min on a wire rack so the base doesn't go soft.",
+              "Rest it 1–2 min on a wire rack.",
               "Finish with Parmesan, oregano and chili flakes.",
-              "Cut into 6 to 8 slices. To eat, fold the slice in half."
-            ]
+              "Cut into 6 to 8 slices.",
+              "Fold the slice in half to eat it ([[the fold|fold]])."
+            ],
+            "ok": "The slice folds without cracking.",
+            "warn": "",
+            "fix": [
+              [
+                "The slice cracks when folded",
+                "Overbaked or stretched too thin. Pull it earlier or stretch a little less."
+              ]
+            ],
+            "dia": null
           }
         ]
       }

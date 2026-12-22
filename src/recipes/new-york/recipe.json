@@ -3,14 +3,15 @@
   "slug": "new-york",
   "order": 2,
   "version": "0.1",
-  "updated": "2026-10-24",
+  "updated": "2026-12-22",
   "ls": "newyork-v1",
+  "bakeAt": 13,
   "features": {
     "preferment": false,
     "sugar": true
   },
   "def": {
-    "mode": "flour",
+    "mode": "pizza",
     "flour": 530,
     "pizzas": 3,
     "w": 300,
@@ -103,7 +104,7 @@
   "ld": {
     "prepTime": "PT1H30M",
     "cookTime": "PT7M",
-    "totalTime": "PT52H",
+    "totalTime": "PT40H",
     "datePublished": "2026-10-24"
   },
   "photos": {
@@ -117,287 +118,171 @@
   },
   "journey": {
     "open": {
-      "scene": "bench",
-      "state": "open",
-      "light": "dusk"
+      "photo": "new-york"
+    },
+    "plan": {
+      "photo": "fermentation"
     },
     "mise": {
-      "scene": "bench",
-      "state": "mise",
-      "light": "eve",
       "tags": [
         {
-          "t": "flour",
-          "at": [
-            705,
-            340
-          ]
+          "t": "flour"
         },
         {
-          "t": "water",
-          "at": [
-            790,
-            250
-          ]
+          "t": "water"
         },
         {
-          "t": "salt",
-          "at": [
-            890,
-            350
-          ]
+          "t": "salt"
         },
         {
           "t": "oil",
-          "at": [
-            990,
-            240
-          ],
           "m": null
         },
         {
           "t": "yeast",
-          "at": [
-            975,
-            296
-          ],
           "m": null
         },
         {
           "t": "sugar",
-          "at": [
-            1000,
-            168
-          ],
           "m": null
         }
-      ]
+      ],
+      "photo": "ingredients"
     },
     "steps": {
       "s1": {
-        "scene": "bowl",
-        "state": "mix",
-        "light": "night",
         "ev": 0,
         "tags": [
           {
-            "t": "flour",
-            "at": [
-              806,
-              200
-            ]
+            "t": "flour"
           },
           {
-            "t": "water",
-            "at": [
-              800,
-              256
-            ]
+            "t": "water"
           },
           {
-            "t": "yeast",
-            "at": [
-              808,
-              312
-            ]
+            "t": "yeast"
           }
-        ]
+        ],
+        "photo": "mixing"
       },
       "s2": {
-        "scene": "bowl",
-        "state": "oil",
-        "light": "night",
         "ev": 0,
         "tags": [
           {
-            "t": "oil",
-            "at": [
-              1010,
-              300
-            ]
+            "t": "oil"
           }
-        ]
+        ],
+        "photo": "oil"
       },
       "s3": {
-        "scene": "slab",
-        "state": "knead",
-        "light": "night",
         "ev": 0,
         "tags": [
           {
-            "t": "knead",
-            "at": [
-              790,
-              430
-            ]
+            "t": "knead"
           }
-        ]
+        ],
+        "photo": "dough"
       },
       "s4": {
-        "scene": "bowl",
-        "state": "rest",
-        "light": "night",
         "ev": 0,
         "tags": [
           {
-            "t": "rest1h",
-            "at": [
-              1100,
-              430
-            ]
+            "t": "rest1h"
           }
-        ]
+        ],
+        "photo": "resting"
       },
       "s5": {
-        "scene": "tray",
-        "state": "pots",
-        "light": "night",
         "ev": 1,
         "tags": [
           {
-            "t": "nPer",
-            "at": [
-              740,
-              468
-            ]
+            "t": "nPer"
           },
           {
-            "t": "total",
-            "at": [
-              950,
-              468
-            ]
+            "t": "total"
           }
-        ]
+        ],
+        "photo": "ny-proofing"
       },
       "s6": {
-        "scene": "tray",
-        "state": "pots-temper",
-        "light": "dusk",
         "ev": 2,
         "tags": [
           {
-            "t": "outh",
-            "at": [
-              830,
-              468
-            ]
+            "t": "outh"
           }
-        ]
+        ],
+        "photo": "ny-proofing"
       },
       "s7": {
-        "scene": "sauce",
-        "state": "ny",
-        "light": "dusk",
         "ev": 2,
         "tags": [
           {
-            "t": "cans",
-            "at": [
-              640,
-              420
-            ]
+            "t": "cans"
           },
           {
-            "t": "cheeseTotal",
-            "at": [
-              1000,
-              440
-            ]
+            "t": "cheeseTotal"
           }
-        ]
+        ],
+        "photo": "ny-sauce"
       },
       "s8": {
-        "scene": "oven",
-        "state": "preheat",
-        "light": "eve",
         "ev": 3,
         "tags": [
           {
-            "t": "top",
-            "at": [
-              780,
-              236
-            ]
+            "t": "top"
           },
           {
-            "t": "bottom",
-            "at": [
-              1000,
-              236
-            ]
+            "t": "bottom"
           }
-        ]
+        ],
+        "photo": "ny-oven"
       },
       "s9": {
-        "scene": "slab",
-        "state": "open",
-        "light": "eve",
         "ev": 4,
         "tags": [
           {
-            "t": "size",
-            "at": [
-              690,
-              500
-            ]
+            "t": "size"
           },
           {
-            "t": "rim",
-            "at": [
-              990,
-              500
-            ]
+            "t": "rim"
           }
-        ]
+        ],
+        "photo": "shaping"
       },
       "s10": {
-        "scene": "oven",
-        "state": "build",
-        "light": "ember",
         "ev": 4,
         "tags": [
           {
-            "t": "sauce",
-            "at": [
-              690,
-              520
-            ]
+            "t": "sauce"
           },
           {
-            "t": "cheese",
-            "at": [
-              860,
-              520
-            ]
+            "t": "cheese"
           }
-        ]
+        ],
+        "photo": "topping"
       },
       "s11": {
-        "scene": "oven",
-        "state": "bake",
-        "light": "ember",
         "ev": 4,
-        "timer": true
+        "timer": true,
+        "photo": "ny-baking"
       },
       "s12": {
-        "scene": "slice",
-        "state": "ny",
-        "light": "ember",
-        "ev": 4
+        "ev": 4,
+        "photo": "ny-slice"
       }
     },
     "cold": [
       {
         "id": "frio",
         "after": "s5",
-        "scene": "fridge",
-        "state": "pots",
-        "light": "cold",
         "ev": 1,
-        "big": "panh"
+        "big": "panh",
+        "photo": "ny-cold"
       }
-    ]
+    ],
+    "end": {
+      "photo": "new-york"
+    }
   },
   "adapt": {
     "panh": [

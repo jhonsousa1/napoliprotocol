@@ -1,0 +1,321 @@
+{
+  "napolitana": {
+    "widths": [
+      800,
+      1600
+    ],
+    "height": 901,
+    "alt": {
+      "pt": "Pizza Margherita com cornicione dourado e forno a lenha ao fundo.",
+      "en": "Margherita pizza with a golden, blistered crust and a wood-fired oven in the background."
+    }
+  },
+  "new-york": {
+    "widths": [
+      800,
+      1600
+    ],
+    "height": 901,
+    "alt": {
+      "pt": "Pizza New York de queijo, cortada em fatias largas e finas.",
+      "en": "New York cheese pizza cut into large, thin slices."
+    }
+  },
+  "ingredients": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 640,
+    "alt": {
+      "pt": "Farinha, água, sal, fermento e azeite sobre a bancada.",
+      "en": "Flour, water, salt, yeast and olive oil on the worktop."
+    }
+  },
+  "dough": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 640,
+    "alt": {
+      "pt": "Mãos trabalham a massa sobre uma bancada enfarinhada.",
+      "en": "Hands working the dough on a floured worktop."
+    }
+  },
+  "fermentation": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 640,
+    "alt": {
+      "pt": "Bolas de massa dispostas em uma bandeja de fermentação.",
+      "en": "Dough balls arranged in a proofing tray."
+    }
+  },
+  "topping": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 640,
+    "alt": {
+      "pt": "Uma concha espalha molho de tomate sobre o disco de massa.",
+      "en": "A ladle spreads tomato sauce over the dough round."
+    }
+  },
+  "oven": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 640,
+    "alt": {
+      "pt": "Pedra refratária e brasas vistas pela boca do forno vazio.",
+      "en": "The baking stone and embers seen through the mouth of an empty oven."
+    }
+  },
+  "preferment": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Pré-fermento com bolhas visíveis em um pote de vidro.",
+      "en": "Bubbling preferment in a glass jar."
+    }
+  },
+  "shaping": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Mãos abrem o centro do disco de massa na bancada enfarinhada.",
+      "en": "Hands stretching the center of a dough round on a floured worktop."
+    }
+  },
+  "sauce": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Tomate triturado, muçarela fresca e folhas de manjericão.",
+      "en": "Crushed tomatoes, fresh mozzarella and basil leaves."
+    }
+  },
+  "mixing": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Massa de pizza sendo misturada à mão em uma tigela de aço.",
+      "en": "Pizza dough being mixed by hand in a steel bowl."
+    }
+  },
+  "ny-proofing": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Bolas de massa em potes transparentes individuais.",
+      "en": "Dough balls in individual clear containers."
+    }
+  },
+  "oil": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Um fio de azeite cai sobre a massa na tigela.",
+      "en": "A thin stream of olive oil falls onto the dough in the bowl."
+    }
+  },
+  "baking": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Pizza Margherita assando diretamente na pedra do forno.",
+      "en": "Margherita pizza baking directly on the oven floor."
+    }
+  },
+  "ny-baking": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Pizza New York de queijo assando no forno de lastro.",
+      "en": "New York cheese pizza baking in a deck oven."
+    }
+  },
+  "ny-slice": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Uma mão segura uma fatia fina de pizza New York dobrada ao meio.",
+      "en": "A hand holds a thin New York pizza slice folded lengthwise."
+    }
+  },
+  "cold": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Bolas de massa em uma bandeja coberta na geladeira.",
+      "en": "Dough balls in a covered tray in the refrigerator."
+    }
+  },
+  "resting": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Massa descansando em uma tigela de aço parcialmente coberta.",
+      "en": "Dough resting in a partially covered steel bowl."
+    }
+  },
+  "ny-oven": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Pedra refratária no interior de um forno de lastro vazio.",
+      "en": "The baking stone inside an empty deck oven."
+    }
+  },
+  "ny-cold": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Potes individuais com massa em uma prateleira da geladeira.",
+      "en": "Individual dough containers on a refrigerator shelf."
+    }
+  },
+  "ny-sauce": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Tomate triturado, muçarela ralada e orégano.",
+      "en": "Crushed tomatoes, grated mozzarella and oregano."
+    }
+  },
+  "cold-jar": {
+    "widths": [
+      640,
+      1280
+    ],
+    "height": 854,
+    "alt": {
+      "pt": "Pote de pré-fermento em uma prateleira da geladeira.",
+      "en": "A jar of preferment on a refrigerator shelf."
+    }
+  },
+  "pantry": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Farinha, tomates pelados, mozzarella, manjericão, sal, fermento, azeite e uma balança sobre a bancada.",
+      "en": "Flour, peeled tomatoes, mozzarella, basil, salt, yeast, olive oil and a scale on the worktop."
+    }
+  },
+  "lamination": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Mãos dobram a massa estendida em retângulo sobre a bancada.",
+      "en": "Hands folding dough stretched into a rectangle on the worktop."
+    }
+  },
+  "tempered": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Três bolas de massa relaxadas, com bolhas na superfície, em uma caixa aberta.",
+      "en": "Three relaxed dough balls with surface bubbles in an open tray."
+    }
+  },
+  "home-oven": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Forno elétrico de bancada aberto, com pedra no piso e resistência acesa no teto.",
+      "en": "Open countertop electric oven with a stone floor and a glowing element on the ceiling."
+    }
+  },
+  "launch": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Pizza crua deslizando da pá para a pedra do forno elétrico.",
+      "en": "Raw pizza sliding off the peel onto the stone of an electric oven."
+    }
+  },
+  "home-baking": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Pizza assando na pedra do forno elétrico enquanto a pá a gira.",
+      "en": "Pizza baking on the stone of an electric oven while a peel turns it."
+    }
+  },
+  "result": {
+    "widths": [
+      640,
+      1152
+    ],
+    "height": 864,
+    "alt": {
+      "pt": "Pizza Margherita cortada, com a borda alta e cheia de alvéolos.",
+      "en": "Sliced Margherita pizza with a tall, airy rim full of open holes."
+    }
+  }
+}

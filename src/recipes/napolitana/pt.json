@@ -1,80 +1,108 @@
 {
   "meta": {
     "title": "Pizza Napolitana: receita e protocolo passo a passo | NapoliProtocol",
-    "description": "Receita de pizza napolitana em casa com pré-fermento, calculadora de massa, cronograma de 3 dias e guia de forno em 13 etapas. Por Jhonathan Sousa.",
+    "description": "Receita de pizza napolitana em casa com pré-fermento, calculadora de massa, cronograma de 3 dias e guia de forno em 12 etapas. Por Jhonathan Sousa.",
     "ogTitle": "Protocolo da Pizza Napolitana",
     "imgAlt": "Protocolo da Pizza Napolitana, por Jhonathan Sousa",
     "og": {
       "eyebrow": "Pizza napolitana em casa",
       "title": "Protocolo da Napolitana",
-      "sub": "Receita, cronograma e forno em 13 etapas, calibrados fornada a fornada.",
+      "sub": "Receita, cronograma e forno em 12 etapas, calibrados fornada a fornada.",
       "by": "por Jhonathan Sousa"
     }
   },
   "html": {
-    "panel.note": "Valores padrão = versão 1.0 consolidada após a primeira fornada. Ficam salvos neste navegador.",
+    "panel.note": "Os valores padrão são a versão 1.0, ajustada depois da primeira fornada. Suas mudanças ficam salvas neste navegador.",
     "panel.reset": "Restaurar v1.0",
-    "oven.note": "Faixa dourada: 25–30 s, avalie se já dá para girar 180°. Faixa verde: 70–120 s, ponto esperado neste forno.",
-    "rules.h2": "Regras da versão 1.0",
-    "rules.sub": "O gargalo atual não é a massa. É a calibração térmica e a técnica de abertura e montagem.",
-    "ing.flour": "Farinha Caputo Pizzeria 00",
-    "recipe.balls": "Panetti",
+    "oven.note": "Faixa dourada: aos 25–30 s, veja se já dá para girar 180°. Faixa verde: 70–120 s, o ponto esperado neste forno.",
+    "rules.h2": "Regras de ouro",
+    "rules.sub": "Se é sua primeira pizza, guarde as seis primeiras. Elas evitam os erros mais comuns de montagem e forno.",
+    "ing.flour": "Farinha Caputo 00 Pizzeria",
+    "recipe.balls": "Bolas (panetti)",
     "name": "Napolitana",
-    "ask.h1": "Pizza *napolitana*: quanta vai sair?",
-    "ask.lead": "Duas respostas e a bancada se arma para você.",
-    "ask.sub": "3 dias · 64% de hidratação",
-    "cold.frio1.h": "Geladeira · noite",
-    "cold.frio1.p": "O pré-fermento trabalha no frio. O cronograma conta a partir da hora de assar.",
-    "cold.frio2.h": "Geladeira · um dia inteiro",
-    "cold.frio2.p": "Os panetti descansam tampados. Quanto mais frio, mais lenta a fermentação."
+    "ask.h1": "Sua primeira pizza *napolitana*",
+    "ask.lead": "O site calcula as quantidades e avisa quando começar.",
+    "ask.sub": "3 dias · 450 °C",
+    "cold.frio1.h": "Por hoje é só",
+    "cold.frio1.p": "O pré-fermento fermenta devagar no frio e ganha bolhas e sabor.",
+    "cold.frio2.h": "Pronto por hoje",
+    "cold.frio2.p": "As bolas descansam tampadas, crescem devagar e ganham sabor. Quanto mais frio, mais lenta a fermentação.",
+    "plano.h": "3 dias, pouco trabalho",
+    "plano.p": "A massa passa quase todo o tempo na geladeira. Seu trabalho soma pouco mais de 2 h, divididas entre os dias."
   },
   "rules": [
-    "Não aumente a hidratação ainda.",
-    "Não troque a Caputo Pizzeria.",
-    "Não sove em excesso. Use descanso e dobras.",
+    "Massa pegajosa na mistura não recebe farinha.",
+    "Observe a massa mais que o relógio.",
+    "Abra na sêmola, não na farinha.",
+    "Antes de lançar, teste se a pizza desliza.",
+    "Pizza montada não espera na pá.",
+    "Pouco molho, pouco queijo.",
+    "Não faça a bola de novo antes de abrir.",
+    "Não use rolo.",
+    "Não aperte a borda (cornicione).",
+    "Sacuda o excesso de farinha da base.",
+    "Água na temperatura certa: a massa sai da mistura a 23–25 °C.",
     "Sal antes do azeite.",
     "Azeite sempre por último.",
-    "Massa pegajosa na mistura não recebe farinha.",
-    "Não reboleie os panetti antes de abrir.",
-    "Não use rolo.",
-    "Não aperte o cornicione.",
-    "Retire o excesso de farinha da base.",
-    "Pouco molho, pouco queijo.",
-    "Pizza montada não espera na pá.",
-    "Teste se desliza antes de lançar.",
-    "Controle topo e pedra separadamente.",
-    "A primeira pizza calibra a sessão.",
-    "Deixe a pedra recuperar entre pizzas.",
-    "Observe a massa mais que o relógio.",
-    "Mude uma variável relevante por vez.",
-    "Próxima sessão: menos calor embaixo, mesma receita.",
-    "Abra na sêmola, não na farinha.",
-    "Água na temperatura certa: a massa sai da mistura a 23–25 °C."
+    "Não sove demais. Use descanso e dobras.",
+    "Controle o calor de cima e o da pedra separadamente.",
+    "Deixe a pedra recuperar entre uma pizza e outra.",
+    "A primeira pizza serve para ajustar o forno.",
+    "Fundo queimou? Na próxima fornada, menos calor embaixo e a mesma receita.",
+    "Mude uma coisa importante por vez.",
+    "No começo, mantenha a hidratação em 64%.",
+    "Não troque a farinha Caputo 00 Pizzeria."
   ],
   "glossary": [
     [
+      "panetto",
       "Panetto",
-      "Cada bola individual de massa. Vira uma pizza. Plural: panetti."
+      "Cada bola de massa. Vira uma pizza. Plural: panetti."
     ],
     [
+      "cornicione",
       "Cornicione",
-      "A borda elevada e aerada. Preservada empurrando o gás do centro para fora."
+      "A borda alta e cheia de ar. Ela se forma quando você empurra o gás do centro para fora."
     ],
     [
+      "laminacao",
       "Laminação",
-      "Estender a massa em retângulo sobre a bancada e dobrar. Sem rolo."
+      "Estender a massa em retângulo na bancada e dobrar. Sem rolo."
     ],
     [
+      "leopard",
       "Leopard spotting",
-      "Pequenos pontos escuros distribuídos no cornicione. Diferente de áreas carbonizadas."
+      "Pequenos pontos escuros espalhados no cornicione. Não são áreas queimadas."
     ],
     [
+      "prefermento",
       "Pré-fermento",
-      "Farinha, mesma massa de água e todo o fermento. 100% de hidratação, próximo de um poolish."
+      "Farinha, o mesmo peso de água e todo o fermento, preparados um dia antes. 100% de hidratação, parecido com um poolish."
     ],
     [
+      "semola",
       "Sêmola rimacinata",
       "Sêmola de trigo duro moída duas vezes. Usada para abrir e na pá: não gruda e queima menos que a farinha 00."
+    ],
+    [
+      "pa",
+      "Pá",
+      "A tábua de cabo longo que leva a pizza até o forno."
+    ],
+    [
+      "hidratacao",
+      "Hidratação",
+      "Quanto de água há na massa em relação à farinha. 64% são 64 g de água para cada 100 g de farinha."
+    ],
+    [
+      "bolear",
+      "Bolear",
+      "Dar formato de bola à massa, esticando a superfície e fechando a base."
+    ],
+    [
+      "gluten",
+      "Glúten",
+      "A rede que se forma na farinha molhada. É ela que dá elasticidade à massa e segura o gás."
     ]
   ],
   "about": {
@@ -84,7 +112,7 @@
     "siteH": "Um caderno de bancada aberto",
     "site": [
       "O NapoliProtocol é o registro de um processo real: a busca por uma pizza napolitana de verdade feita em casa, sem forno a lenha. Cada número da receita, cada etapa e cada regra saiu de fornadas testadas, anotadas e corrigidas.",
-      "Em vez de uma receita fixa, a página funciona como uma ferramenta. Você informa a farinha ou o número de pizzas, a temperatura da geladeira e a hora em que quer assar, e ela recalcula quantidades, cronograma e instruções. As etiquetas de cada etapa mostram o que vem da receita base, o que foi adaptado e o que foi aprendido errando.",
+      "Em vez de uma receita fixa, a página funciona como uma ferramenta. Você informa o número de pizzas, a temperatura da geladeira e a hora em que quer assar, e ela recalcula quantidades, cronograma e instruções. Cada etapa diz para que serve, o que fazer, como reconhecer o ponto certo e como resolver o que der errado.",
       "Criado por Jhonathan Sousa. É um projeto independente, sem patrocínio: as marcas citadas (farinha, tomate, forno) são simplesmente as usadas nos testes."
     ],
     "pizzaEb": "A pizza napolitana",
@@ -113,6 +141,104 @@
       ]
     ]
   },
+  "plan": [
+    {
+      "day": "Dia 1",
+      "ev": 0,
+      "do": "Misture o pré-fermento e deixe na geladeira.",
+      "work": "10 min"
+    },
+    {
+      "day": "Dia 2",
+      "ev": 2,
+      "do": "Misture a massa, faça as dobras, ponha o azeite e divida em bolas, que voltam para a geladeira.",
+      "work": "1 h"
+    },
+    {
+      "day": "Dia 3",
+      "ev": 4,
+      "do": "Tire a massa da geladeira, prepare o molho, aqueça o forno e asse.",
+      "work": "~1 h"
+    }
+  ],
+  "kit": {
+    "picks": [
+      {
+        "name": "Farinha Caputo 00 Pizzeria",
+        "kind": "Farinha italiana",
+        "qty": "{flour} g",
+        "why": "É a farinha usada nos testes que calibraram esta receita."
+      },
+      {
+        "name": "Tomate Pelati Mutti 400 g",
+        "kind": "Tomate italiano",
+        "qty": "{cans} × 400 g",
+        "why": "É o tomate que uso no molho, só esmagado com as mãos e salgado."
+      }
+    ],
+    "buy": [
+      [
+        "Fermento seco instantâneo",
+        "{yeast} g",
+        "ou {yeastFresh} g de fermento fresco"
+      ],
+      [
+        "Sal",
+        "",
+        "{salt} g na massa e {canSalt} g no molho"
+      ],
+      [
+        "Azeite extravirgem",
+        "{oil} g",
+        "mais um fio em cada pizza"
+      ],
+      [
+        "Mozzarella fresca",
+        "{cheeseTotal} g",
+        "bem escorrida"
+      ],
+      [
+        "Manjericão fresco",
+        "",
+        "algumas folhas por pizza"
+      ],
+      [
+        "Sêmola rimacinata",
+        "",
+        "para abrir a massa e usar na pá"
+      ]
+    ],
+    "tools": [
+      [
+        "Balança de 0,1 g",
+        "o fermento pesa só {yeast} g"
+      ],
+      [
+        "Pote de vidro com tampa",
+        "para o pré-fermento; o vidro deixa ver as bolhas"
+      ],
+      [
+        "Tigela",
+        "para misturar e dobrar a massa"
+      ],
+      [
+        "Recipiente com tampa",
+        "para as bolas fermentarem na geladeira"
+      ],
+      [
+        "Pá de pizza",
+        "para montar e levar ao forno"
+      ],
+      [
+        "Forno com pedra",
+        "os números desta receita são do forno elétrico BIG HORN"
+      ],
+      [
+        "Termômetros (opcional)",
+        "culinário para água e massa; infravermelho para a pedra"
+      ]
+    ]
+  },
   "js": {
     "steps": [
       {
@@ -122,18 +248,41 @@
           {
             "id": "s1",
             "t": "Montar o pré-fermento",
-            "time": "10 min + 1 h ambiente",
-            "src": [
-              "d",
-              "a"
-            ],
+            "work": "10 min",
+            "wait": "1 h",
+            "goal": "Criar o [[pré-fermento|prefermento]], uma massa mole que dá sabor e força à pizza.",
             "li": [
-              "Misture a seco {pfFlour} g de farinha com {yeast} g de fermento seco instantâneo (ou {yeastFresh} g de fermento fresco).",
-              "Adicione {pfWater} g de água e mexa até formar uma pasta grosseira, sem farinha seca.",
-              "Tampe. Deixe 1 h em temperatura ambiente.",
+              "Misture, ainda secos, {pfFlour} g de farinha e {yeast} g de fermento seco instantâneo (ou {yeastFresh} g de fermento fresco).",
+              "Adicione {pfWater} g de água.",
+              "Mexa até virar uma pasta grosseira, sem farinha seca.",
+              "Tampe o pote.",
+              "Deixe 1 h em temperatura ambiente.",
               "Leve à geladeira ({fridge} °C) por cerca de {pfh} h."
             ],
-            "tip": "A receita original pede 12–16 h a 12 °C. Numa geladeira mais fria, o tempo maior compensa. Pronto quando tiver bolhas, estrutura interna e nenhum sinal de colapso. Se ainda não tiver bolhas, deixe 1–2 h fora antes de usar; se já colapsou, use imediatamente."
+            "ok": "No dia seguinte: muitas bolhas, estrutura por dentro e nenhum sinal de que murchou.",
+            "warn": "",
+            "fix": [
+              [
+                "Ainda sem bolhas",
+                "Deixe 1–2 h fora da geladeira antes de usar."
+              ],
+              [
+                "Já murchou (colapsou)",
+                "Use imediatamente."
+              ],
+              [
+                "Por que tanto tempo na geladeira",
+                "A receita original pede 12–16 h a 12 °C. Numa geladeira mais fria, o tempo maior compensa."
+              ]
+            ],
+            "dia": {
+              "id": "jar",
+              "caps": [
+                "Cedo: poucas bolhas",
+                "No ponto: cheio de bolhas, sem murchar",
+                "Passou: murchou no meio"
+              ]
+            }
           }
         ]
       },
@@ -143,76 +292,131 @@
         "items": [
           {
             "id": "s2",
-            "t": "Mistura inicial",
-            "time": "~10 min + descanso",
-            "src": [
-              "a"
-            ],
+            "t": "Misturar a massa",
+            "work": "10 min",
+            "wait": "15–20 min",
+            "goal": "Juntar toda a farinha, a água e o sal. O azeite só entra depois.",
             "li": [
-              "Use o pré-fermento direto da geladeira, sem longo aquecimento.",
-              "Dissolva {salt} g de sal em {finWater} g de água a {waterT} °C.",
+              "Tire o [[pré-fermento|prefermento]] da geladeira e use na hora, sem esperar esquentar.",
+              "Dissolva {salt} g de sal em {finWater} g de água a {waterT} °C.",
               "Junte ao pré-fermento {finFlour} g de farinha e a água com sal.",
-              "Misture até hidratar toda a farinha. Não precisa ficar lisa.",
-              "Meça a massa ao fim da mistura: o alvo é 23–25 °C. Anote no diário de fornadas.",
-              "Tampe e descanse. O tempo desenvolve o glúten por você."
+              "Misture com a mão até não sobrar farinha seca.",
+              "Meça a temperatura da massa e anote no diário de fornadas, na tela de resultado.",
+              "Tampe e deixe descansar. O tempo desenvolve o [[glúten|gluten]] por você."
             ],
-            "tip": "O sal entra junto com a segunda parte da farinha, sempre antes do azeite."
+            "ok": "Toda a farinha está molhada e a massa saiu da mistura a 23–25 °C. Não precisa estar lisa.",
+            "warn": "Massa pegajosa agora é normal. Não acrescente farinha.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s5",
-            "t": "Desenvolver o glúten",
-            "time": "ciclos de descanso + dobras",
-            "src": [
-              "a",
-              "l"
-            ],
+            "t": "Fazer as dobras",
+            "work": "10 min",
+            "wait": "~1 h",
+            "goal": "Dar força à massa ([[glúten|gluten]]) sem sovar.",
             "li": [
-              "Faça 3 séries de dobras, uma a cada 15–20 min, com a massa tampada entre elas. Sem sova agressiva.",
-              "Pare quando a massa estiver lisa, arredondada, elástica e com tensão na superfície."
+              "Puxe um lado da massa para cima e dobre sobre o centro.",
+              "Gire a tigela 90°.",
+              "Repita até dobrar os 4 lados.",
+              "Tampe e espere 15–20 min.",
+              "Faça ao todo 3 séries de dobras."
             ],
-            "tip": "Na 1ª fornada, tempo e descanso fizeram a maior parte do trabalho. Não persiga lisura perfeita por sova contínua."
+            "ok": "Massa lisa, arredondada, elástica e com a superfície esticada.",
+            "warn": "Não sove com força.",
+            "fix": [
+              [
+                "A massa ainda não está lisa",
+                "Não sove sem parar atrás de uma lisura perfeita. Na primeira fornada, tempo e descanso fizeram a maior parte do trabalho."
+              ]
+            ],
+            "dia": {
+              "id": "fold",
+              "caps": [
+                "Puxe um lado para cima",
+                "Dobre sobre o centro",
+                "Gire 90°",
+                "Repita nos 4 lados"
+              ]
+            }
           },
           {
             "id": "s6",
-            "t": "Azeite por último",
-            "time": "~10 min",
-            "src": [
-              "d"
-            ],
+            "t": "Colocar o azeite",
+            "work": "10 min",
+            "wait": "",
+            "goal": "Deixar a massa macia. O azeite entra por último, com a massa já firme.",
             "li": [
-              "Com a massa já estruturada, adicione {oil} g de azeite aos poucos.",
-              "Incorpore com pinça e dobras até absorver por completo."
+              "Adicione {oil} g de azeite aos poucos.",
+              "Faça pinça: aperte a massa entre o polegar e os dedos, atravessando ela várias vezes.",
+              "Dobre a massa sobre si mesma.",
+              "Repita pinça e dobras até o azeite sumir."
             ],
-            "tip": "A massa fica escorregadia, brilhante e parece mais fraca. É normal. Não adicione farinha."
+            "ok": "Azeite todo absorvido, massa brilhante.",
+            "warn": "A massa fica escorregadia e parece mais fraca. É normal. Não adicione farinha.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s7",
-            "t": "Pós-azeite e laminação",
-            "time": "~1 h 30",
-            "src": [
-              "d",
-              "a"
-            ],
+            "t": "Laminar e descansar",
+            "work": "15 min",
+            "wait": "~1 h 20",
+            "goal": "Organizar a massa em camadas para ela ficar forte e uniforme. Isso se chama [[laminação|laminacao]].",
             "li": [
-              "Descanse 3–5 min.",
-              "Laminação: estenda a massa delicadamente em retângulo na bancada e dobre sobre si. Sem rolo e sem rasgar.",
-              "Forme uma bola. Descanse 15 min.",
-              "Faça dobras suaves e descanse cerca de 1 h."
-            ]
+              "Deixe a massa descansar 3–5 min.",
+              "Estenda na bancada, com cuidado, em um retângulo.",
+              "Dobre em três e feche em bola.",
+              "Descanse 15 min.",
+              "Faça dobras suaves.",
+              "Descanse cerca de 1 h."
+            ],
+            "ok": "Uma bola de superfície lisa, sem rasgos.",
+            "warn": "Sem rolo e sem rasgar a massa.",
+            "fix": [
+              [
+                "A massa resiste ou ameaça rasgar",
+                "Pare, espere alguns minutos e continue."
+              ]
+            ],
+            "dia": {
+              "id": "lam",
+              "caps": [
+                "Estenda em retângulo",
+                "Dobre em três",
+                "Feche em bola"
+              ]
+            }
           },
           {
             "id": "s8",
             "t": "Dividir e bolear",
-            "time": "~15 min",
-            "src": [
-              "d"
-            ],
+            "work": "15 min",
+            "wait": "",
+            "goal": "Separar uma bola para cada pizza. Cada uma se chama [[panetto|panetto]].",
             "li": [
-              "Divida em {n} panetti de {per} g (massa total {total} g).",
-              "Boleie com tensão na superfície e feche bem a base.",
-              "Recipiente tampado, geladeira por cerca de {panh} h."
+              "Divida a massa ({total} g) em {n} pedaços de {per} g.",
+              "Para [[bolear|bolear]], leve as bordas de cada pedaço ao centro.",
+              "Vire com a emenda para baixo e arraste na bancada até a superfície esticar.",
+              "Guarde em recipiente tampado, com espaço entre as bolas.",
+              "Leve à geladeira por cerca de {panh} h."
             ],
-            "tip": "Receita base: 24–36 h a 5 °C. A {fridge} °C a fermentação anda mais rápido; avalie pela aparência."
+            "ok": "Bolas lisas, com a superfície esticada e a base bem fechada.",
+            "warn": "",
+            "fix": [
+              [
+                "Quanto tempo deixar na geladeira",
+                "A receita base pede 24–36 h a 5 °C. A {fridge} °C a fermentação anda mais rápido, então avalie pela aparência."
+              ]
+            ],
+            "dia": {
+              "id": "ball",
+              "caps": [
+                "Leve as bordas ao centro",
+                "Vire com a emenda para baixo",
+                "Arraste na bancada até esticar"
+              ]
+            }
           }
         ]
       },
@@ -222,130 +426,205 @@
         "items": [
           {
             "id": "s9",
-            "t": "Temperar os panetti",
-            "time": "~{outh} h fora",
-            "src": [
-              "d",
-              "l"
-            ],
+            "t": "Tirar a massa da geladeira",
+            "work": "quase nada",
+            "wait": "~{outh} h",
+            "goal": "Deixar os [[panetti|panetto]] voltarem à temperatura ambiente para abrirem sem rasgar.",
             "li": [
-              "Retire da geladeira cerca de {outh} h antes de assar (com o ambiente a {room} °C; mais calor, menos tempo).",
-              "Ponto: cresceu, muitas bolhas pequenas e algumas maiores, lateral aerada, mantém o formato, sem colapso, relaxado.",
-              "Em pote de 1 L, a referência é a massa chegar à metade."
+              "Tire da geladeira cerca de {outh} h antes de assar (com o ambiente a {room} °C).",
+              "Deixe tampados.",
+              "Durante a espera, faça o molho (etapa 08) e ligue o forno (etapa 09) na hora marcada."
             ],
-            "tip": "warn|Não reboleie. Isso expulsa o gás da fermentação."
+            "ok": "Cresceu, tem muitas bolhas pequenas e algumas maiores, lateral aerada, mantém o formato, não murchou e está relaxada. Em pote de 1 L, a massa chega à metade.",
+            "warn": "Não faça a bola de novo. Isso expulsa o gás da fermentação.",
+            "fix": [
+              [
+                "Está mais quente que o normal",
+                "Com mais calor, deixe menos tempo fora."
+              ]
+            ],
+            "dia": {
+              "id": "proof",
+              "caps": [
+                "Cedo: firme e pequena",
+                "No ponto: cresceu, cheia de bolhas",
+                "Passou: murchou e espalhou"
+              ]
+            }
           },
           {
             "id": "s10",
             "t": "Preparar molho e queijo",
-            "time": "~15 min",
-            "src": [
-              "l"
-            ],
+            "work": "15 min",
+            "wait": "",
+            "goal": "Deixar as coberturas prontas enquanto a massa volta à temperatura ambiente.",
             "li": [
-              "Esmague com as mãos {cans} lata(s) de pelati (sem liquidificador, sem cozinhar).",
-              "Tempere com 4–5 g de sal por lata. Sem açúcar.",
-              "Corte {cheeseTotal} g de mozzarella em pedaços pequenos e deixe escorrer."
-            ]
+              "Esmague com as mãos o tomate pelati ({cans} × 400 g).",
+              "Tempere com 4–5 g de sal por lata ({canSalt} g no total).",
+              "Corte {cheeseTotal} g de mozzarella em pedaços pequenos.",
+              "Deixe o queijo escorrer."
+            ],
+            "ok": "Molho rústico, sem pedaços grandes, e queijo sem água sobrando.",
+            "warn": "Sem liquidificador, sem cozinhar e sem açúcar.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s11",
-            "t": "Pré-aquecer o BIG HORN",
-            "time": "30–40 min",
-            "src": [
-              "l"
-            ],
+            "t": "Pré-aquecer o forno",
+            "work": "quase nada",
+            "wait": "30–40 min",
+            "goal": "Aquecer bem a pedra. Os números abaixo são do forno elétrico BIG HORN, com resistências separadas em cima e embaixo.",
             "li": [
-              "Superior em {top} °C, inferior em {bottom} °C.",
-              "Se tiver termômetro infravermelho, meça o centro da pedra e anote no diário de fornadas."
+              "Ligue o forno.",
+              "Ajuste a resistência de cima para {top} °C.",
+              "Ajuste a de baixo para {bottom} °C.",
+              "Espere 30–40 min.",
+              "Se tiver termômetro infravermelho, meça o centro da pedra e anote no diário de fornadas, na tela de resultado."
             ],
-            "tip": "warn|Na 1ª fornada (inferior ~390–410 °C) o fundo carbonizou antes do topo. Por isso a inferior baixou."
+            "ok": "Passaram 30–40 min e o forno chegou às temperaturas ajustadas.",
+            "warn": "Não exagere no calor de baixo: na primeira fornada, com a resistência de baixo em ~390–410 °C, o fundo carbonizou antes de o topo assar.",
+            "fix": [
+              [
+                "Só tenho forno de casa",
+                "Use pedra ou aço no nível mais alto, forno no máximo por 45–60 min, e ligue o grill ao lançar. Asse 4–7 min; a pizza sai mais crocante. Isso está fora do que este protocolo calibrou."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s12",
             "t": "Abrir a massa",
-            "time": "~1 min por pizza",
-            "src": [
-              "l"
-            ],
+            "work": "~1 min",
+            "wait": "",
+            "goal": "Formar o disco guardando o gás na borda, o [[cornicione|cornicione]].",
             "li": [
-              "Um panetto por vez. Use sêmola de grano duro (rimacinata) na bancada, não farinha: queima menos na pedra.",
+              "Espalhe [[sêmola|semola]] na bancada, não farinha: ela queima menos na pedra.",
+              "Pegue um [[panetto|panetto]] por vez.",
               "Pressione do centro para fora com as pontas dos dedos, empurrando o gás para a borda.",
-              "Deixe 1–1,5 cm de borda sem pressionar.",
-              "Complete com as mãos até ~30–32 cm. Sem rolo."
+              "Deixe 1–1,5 cm de borda sem apertar.",
+              "Abra com as mãos até ~30–32 cm.",
+              "Sacuda o excesso de sêmola da base."
             ],
-            "tip": "warn|Bata o excesso da base: sêmola ou farinha solta na pedra queima e amarga. Lição da 1ª fornada: borda de 2 cm deixou o cornicione grosso demais."
+            "ok": "Disco de ~30–32 cm com a borda cheia de ar.",
+            "warn": "Sem rolo. Sêmola ou farinha solta na pedra queima e amarga.",
+            "fix": [
+              [
+                "A borda ficou grossa demais",
+                "Deixe no máximo 1,5 cm sem apertar. Na primeira fornada, 2 cm ficou grosso demais."
+              ],
+              [
+                "A massa encolhe de volta",
+                "Espere um pouco e volte a abrir."
+              ]
+            ],
+            "dia": {
+              "id": "open",
+              "caps": [
+                "Pressione do centro para fora",
+                "Deixe 1–1,5 cm de borda",
+                "Abra até 30–32 cm"
+              ]
+            }
           },
           {
             "id": "s13",
-            "t": "Montar e lançar",
-            "time": "30–60 s na pá",
-            "src": [
-              "l"
-            ],
+            "t": "Montar a pizza",
+            "work": "30–60 s",
+            "wait": "",
+            "goal": "Cobrir a massa e levá-la ao forno ainda solta na [[pá|pa]].",
             "li": [
-              "{sauce} g de molho, {cheese} g de mozzarella espaçada, manjericão e um fio de azeite.",
-              "Deixe áreas de tomate visíveis.",
-              "Antes de lançar, faça um pequeno movimento horizontal: a pizza tem que deslizar inteira.",
-              "Presunto cru e rúcula entram depois do forno."
-            ]
+              "Polvilhe [[sêmola|semola]] na pá e passe o disco para ela.",
+              "Espalhe {sauce} g de molho, deixando áreas de tomate à vista depois do queijo.",
+              "Distribua {cheese} g de mozzarella, espaçada.",
+              "Coloque manjericão e um fio de azeite.",
+              "Chacoalhe a pá de leve: a pizza tem que deslizar inteira.",
+              "Encoste a ponta da pá no fundo da pedra e puxe de volta num movimento curto."
+            ],
+            "ok": "A pizza desliza inteira na pá e ainda há tomate à vista.",
+            "warn": "Monte em 30–60 s: pizza montada não espera na pá. Presunto cru e rúcula entram só depois do forno.",
+            "fix": [
+              [
+                "A pizza grudou na pá",
+                "Levante a borda, jogue sêmola por baixo e chacoalhe curto."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s14",
             "t": "Assar e girar",
-            "time": "70–120 s",
-            "src": [
-              "l"
-            ],
+            "work": "70–120 s",
+            "wait": "3–5 min",
+            "goal": "Assar por igual. A primeira pizza serve para ajustar o forno: use o diagnóstico na tela de resultado.",
             "li": [
-              "Aos 25–30 s, veja se já tem estrutura para girar 180°.",
-              "Depois, pequenos ajustes de rotação até a cor uniforme.",
-              "A primeira pizza calibra o forno. Use o diagnóstico abaixo.",
-              "Entre pizzas, espere a pedra recuperar: 3–5 min ou até voltar à temperatura medida no pré-aquecimento."
+              "Aos 25–30 s, veja se a base já firmou.",
+              "Se firmou, gire a pizza 180°.",
+              "Depois, gire aos poucos até a cor ficar uniforme.",
+              "Retire do forno, em geral entre 70 e 120 s.",
+              "Antes da próxima, espere a pedra recuperar: 3–5 min, ou até voltar à temperatura do pré-aquecimento."
             ],
-            "tip": "Busque pontos escuros pequenos e distribuídos no cornicione, não áreas pretas."
+            "ok": "Pontos escuros pequenos e espalhados no [[cornicione|cornicione]], sem áreas pretas.",
+            "warn": "",
+            "fix": [
+              [
+                "Fundo queima antes do topo",
+                "Reduza a resistência de baixo."
+              ],
+              [
+                "Tudo pálido",
+                "Aumente calor ou tempo. Confira se a pedra recuperou e se o pré-aquecimento chegou a 30–40 min."
+              ],
+              [
+                "Pontos pretos e gosto amargo",
+                "Provável farinha solta na base. Sacuda o excesso antes de lançar e limpe a pedra."
+              ]
+            ],
+            "dia": {
+              "id": "turn",
+              "caps": [
+                "Lance a pizza na pedra",
+                "25–30 s: gire 180°",
+                "70–120 s: pronta"
+              ]
+            }
           }
         ]
       }
     ],
-    "src": {
-      "d": "Receita base",
-      "a": "Adaptado",
-      "l": "Lição 1ª fornada"
-    },
     "warn": {
-      "hyd": "Hidratação diferente de 64%. A versão 1.0 recomenda não mudar ainda.",
-      "per": "Panetti de {per} g ficam fora da faixa de 260–280 g. Veja a alternativa ou ajuste a farinha.",
-      "bottom": "Inferior acima de 390 °C queimou o fundo na 1ª fornada."
+      "hyd": "Hidratação diferente de 64%. Na primeira pizza, fique nos 64%.",
+      "per": "As bolas de {per} g estão fora da faixa de 260–280 g. Veja a alternativa ou ajuste a farinha.",
+      "bottom": "Com a resistência de baixo acima de 390 °C, o fundo queimou na primeira fornada."
     },
     "diag": [
       [
         "Fundo queima antes do topo",
-        "Reduza a resistência inferior.",
+        "Reduza a resistência de baixo.",
         "bottom",
         -10
       ],
       [
         "Fundo muito claro",
-        "Aumente a resistência inferior.",
+        "Aumente a resistência de baixo.",
         "bottom",
         10
       ],
       [
         "Fundo bom, cornicione pálido",
-        "Aumente a resistência superior.",
+        "Aumente a resistência de cima.",
         "top",
         10
       ],
       [
         "Topo queima antes do fundo",
-        "Reduza a resistência superior.",
+        "Reduza a resistência de cima.",
         "top",
         -10
       ],
       [
         "Tudo pálido",
-        "Aumente energia ou tempo. Confira se a pedra recuperou e se o pré-aquecimento chegou a 30–40 min."
+        "Aumente calor ou tempo. Confira se a pedra recuperou e se o pré-aquecimento chegou a 30–40 min."
       ],
       [
         "Boa cor em ~80–100 s",
@@ -353,18 +632,18 @@
       ],
       [
         "Pontos pretos com gosto amargo",
-        "Provável farinha solta na base. Bata o excesso antes de lançar e limpe a pedra."
+        "Provável farinha solta na base. Sacuda o excesso antes de lançar e limpe a pedra."
       ]
     ],
     "ld": {
       "name": "Pizza napolitana caseira com pré-fermento (protocolo de 3 dias)",
-      "description": "Receita de pizza napolitana com farinha Caputo Pizzeria 00, pré-fermento, 64% de hidratação e fermentação longa na geladeira, com cronograma de 3 dias e guia de forno.",
+      "description": "Receita de pizza napolitana com farinha Caputo 00 Pizzeria, pré-fermento, 64% de hidratação e fermentação longa na geladeira, com cronograma de 3 dias e guia de forno.",
       "yield": "{n} pizzas de 30–32 cm",
       "category": "Pizza",
       "cuisine": "Italiana (napolitana)",
-      "keywords": "pizza napolitana, receita de pizza napolitana, massa de pizza napolitana, pré-fermento, poolish, pizza caseira, Caputo Pizzeria",
+      "keywords": "pizza napolitana, receita de pizza napolitana, massa de pizza napolitana, pré-fermento, poolish, pizza caseira, Caputo 00 Pizzeria, tomate pelati Mutti",
       "toppings": [
-        "{sauce} g de tomate pelati esmagado com sal",
+        "{sauce} g de tomate Pelati Mutti esmagado com sal",
         "{cheese} g de mozzarella",
         "Folhas de manjericão",
         "Azeite extravirgem a gosto"
@@ -374,43 +653,43 @@
       "ev": [
         [
           "Montar o pré-fermento",
-          "Etapa 01. Mistura e 1 h em temperatura ambiente."
+          "Etapa 01. Misture e deixe 1 h em temperatura ambiente."
         ],
         [
           "Pré-fermento na geladeira",
           "{pfh} h a {fridge} °C."
         ],
         [
-          "Mistura final",
+          "Misturar a massa",
           "Etapas 02–05. Cerca de 2 h 30 de trabalho intercalado com descansos."
         ],
         [
           "Dividir, bolear e refrigerar",
-          "Etapa 06. {panh} h na geladeira."
+          "Etapa 06. Depois, {panh} h na geladeira."
         ],
         [
-          "Retirar os panetti",
-          "Etapa 07. Avalie o ponto; prepare molho e queijo nesse intervalo."
+          "Tirar a massa da geladeira",
+          "Etapa 07. Avalie o ponto e, na espera, prepare molho e queijo (etapa 08)."
         ],
         [
           "Ligar o forno",
-          "Etapa 09. {top} °C / {bottom} °C."
+          "Etapa 09. {top} °C em cima, {bottom} °C embaixo."
         ],
         [
           "Assar",
-          "Etapas 10–12. A primeira pizza calibra."
+          "Etapas 10–12. A primeira pizza calibra o forno."
         ]
       ],
-      "past": "<b>Começo no passado.</b> Para assar nesse horário, o pré-fermento já deveria ter começado. Adie o forno ou reduza os tempos de geladeira.",
-      "over36": "<b>Panetti acima de 36 h.</b> Passa do máximo da receita base."
+      "past": "<b>Começo no passado.</b> Para assar nesse horário, o pré-fermento já deveria ter começado. Asse mais tarde ou reduza os tempos de geladeira.",
+      "over36": "<b>Bolas há mais de 36 h na geladeira.</b> Passa do máximo da receita base."
     },
     "timer": {
       "msg": [
         "Deixe a base firmar.",
-        "Avalie: já dá para girar 180°?",
-        "Gire conforme a cor. Observe o cornicione.",
+        "Veja se já dá para girar 180°.",
+        "Gire conforme a cor. Observe a borda.",
         "Janela de ponto. Confira fundo e topo.",
-        "Passou de 120 s. Se ainda pálida, falta energia."
+        "Passou de 120 s. Se ainda está pálida, falta calor."
       ]
     }
   },

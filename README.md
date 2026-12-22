@@ -1,6 +1,6 @@
 # NapoliProtocol
 
-Protocolos de pizza em português e inglês, com passo a passo animado — https://napoliprotocol.com
+Protocolos de pizza em português e inglês, com passo a passo visual — https://napoliprotocol.com
 
 - Napolitana (receita principal): `/<idioma>/`
 - New York (v0.1, em teste): `/<idioma>/new-york/`
@@ -12,36 +12,49 @@ Por [Jhonathan Sousa](https://www.instagram.com/jhonsousa1/). © 2026, todos os 
 - Textos comuns do site: `src/i18n/<idioma>.json`
 - Cada receita: `src/recipes/<id>/recipe.json` (padrões, cronograma, timer, avisos) e `src/recipes/<id>/<idioma>.json` (textos)
 - Layout e lógica: `src/template.html`, `src/style.css`, `src/app.js` (estado, cálculo, ferramentas), `src/journey.js` (câmera, navegação)
+- Desenhos dos gestos: `src/diagrams/<id>.svg`, quadros `<svg viewBox="0 0 160 120">` separados por `<!--frame-->`, sem texto nem `id=`
+- Estratégia, linguagem visual e contrato de dados e marcação: `design/06-diretrizes.md`
 - Gerar o site: `python3 build.py` (use `--images` para regenerar as imagens). Requer Google Chrome.
 - O GitHub Pages publica a pasta `docs/`.
+
+## Fluxo
+
+Abertura (quantas pizzas, quando vai comer) → plano (3 dias, calendário `.ics`) → compras (o que uso e recomendo, o resto, utensílios) → 12 etapas, com pausas de geladeira → resultado (diagnóstico e diário) → regras, glossário e sobre. "Começar" e "Continuar" entram no modo imersivo; "Ler tudo em uma página" rola. Progresso, lista de compras e parâmetros ficam no navegador.
+
+## Schema da receita
+
+Em `<idioma>.json` (mesmas chaves e listas do mesmo tamanho em pt e en):
+
+- `plan`: `[{day, ev, do, work}]`, um item por dia de trabalho (`ev` é o índice do cronograma).
+- `kit`: `picks` `[{name, kind, qty, why}]`, `buy` `[[nome, quantidade, nota]]`, `tools` `[[nome, por quê]]`.
+- `glossary`: `[[slug, termo, definição]]`. Nos campos `goal`, `li`, `ok` e `warn`, `[[texto|slug]]` abre a definição.
+- `js.steps[].items[]`: `id`, `t`, `work`, `wait` (`""` se não há), `goal`, `li`, `ok`, `warn` (`""` se não há), `fix` `[[problema, o que fazer]]`, `dia` `{id, caps}` ou `null`.
+- Textos aceitam `{chave}` de `CALC_KEYS` (`build.py`); o valor não traz unidade.
+
+Em `recipe.json`, `bakeAt` é a hora padrão da refeição (19.5 = 19:30), `def.mode` é `"pizza"` e `journey` tem `open`, `plan`, `mise`, `steps`, `cold` e `end`.
 
 ## Nova receita
 
 1. Copie `src/recipes/new-york/` para `src/recipes/<id>/` e ajuste `id`, `slug`, `order`, `version` e `ls`.
 2. Escreva os textos em pt e en (mesmas chaves).
-3. Monte `journey` em `recipe.json` reaproveitando as composições (ou pinte uma nova em `src/scenes/`), com `cold.<id>.h/.p` e `tag.*` próprios.
-4. Adicione a ilustração em `PIZZAS` no `build.py` e rode `python3 build.py --images`.
-O build falha se faltar alguma chave ou se termos exclusivos da napolitana aparecerem em outra receita.
+3. Monte `journey` em `recipe.json` com uma chave `photo` para cada cena e textos próprios em `cold.<id>.h/.p` e `tag.*`.
+4. Rode `python3 build.py --images` para gerar as imagens de compartilhamento (usam a foto de `journey.open`).
 
-## Jornada e cenas (ilustração)
+O build falha se faltar alguma chave, desenho ou slug, se sobrar chave sem uso ou se termos exclusivos da napolitana aparecerem em outra receita.
 
-O site é um percurso ("Piano Sequenza"): abertura, prólogo, uma cena por etapa, interlúdios da geladeira e epílogo. Cada ladrilho (`.tile`) tem uma figura SVG fixa que a rolagem desloca na horizontal (CSS `view-timeline`; fallback em `src/journey.js`). Sem movimento, sem JS ou no pré-render, a figura fica parada em cima do cartão.
+## Jornada em imagens
 
-- **Mapa etapa → cena**: `src/recipes/<id>/recipe.json › journey` (`open`, `mise`, `steps.<id>` com `scene`, `state`, `light`, `ev`, `tags`, `timer`; `cold` para os interlúdios). `light` é um momento do dia (`dusk eve night morning noon golden ember cold`); a parede e a bancada vêm de CSS e a emenda entre ladrilhos é garantida pelo build.
-- **Composições**: `src/scenes/<composição>.svg` (`bench jar fridge bowl slab tray sauce oven slice`, mais `pending.svg`). São fragmentos sem `<svg>` raiz, divididos em camadas por `<!--@far-->`, `<!--@sub-->`, `<!--@fx-->` e `<!--@near-->`, com blocos condicionais **não aninhados** `<!--if:estado outro-->…<!--/if-->` (tokens: o estado, o id da receita, `pf`/`sugar`/`wsplit`, e combinações `estado+pf`, `estado+<receita>`). Quadro 1600×900, bancada em y = 600, caixa segura do assunto x 650–1210, y 190–630. Sem `id=`, sem texto com palavras, no máximo um `#paint` por estado. Materiais, filtros e adereços reutilizados ficam em `src/scenes/defs.svg`.
-- **Etiquetas de quantidade** são HTML em coordenadas da arte (`journey.<…>.tags`, texto em `tag.*` dos arquivos de i18n e da receita); o número vem de `{chave}` do cálculo.
-- **Orçamento**: até 14 KB e 260 elementos por ladrilho e 240 KB de SVG por página; `python3 build.py --sizes` imprime a tabela. Passar disso é erro do build.
-- **Prévia rápida da arte**: `python3 design/jornada/tools/art.py <cena> <estado> <luz> [claro|escuro] [receita]` (ou `sheet <nome> cena:estado:luz …`).
-- **QA** (Chrome via CDP, sem dependências): `node design/jornada/tools/cdp.mjs shots|checks|seam|tags|mobile|contrast|func|kb|wheel|perf`.
-- Textos de interface novos ficam em `src/i18n/<idioma>.json` e `src/recipes/<id>/<idioma>.json` (`ask.*`, `cold.<id>.*`, `tag.*`). O build falha se faltar chave, se sobrar chave sem uso ou se pt e en divergirem.
-- Endereços antigos `/es/`, `/it/`, `/zh/` redirecionam para `/en/` (idiomas removidos em nov/2026).
+A abertura e as etapas usam imagens geradas em estilo fotográfico, com capas próprias para a Napolitana e a New York. O texto e o timer ficam junto à cena no desktop e abaixo dela em telas estreitas.
+
+- **Modo imersivo** abre uma etapa por vez, com a cena em destaque, navegação pelo índice e pelas setas do teclado e saída com Escape.
+- `src/journey-photos/` contém as versões WebP e o catálogo `photos.json`, com dimensões e descrições alternativas em português e inglês. A chave `photo` de cada etapa em `recipe.json` aponta para o catálogo.
+- O build copia as imagens para `docs/img/journey/`, gera `srcset` para telas de diferentes larguras e carrega as cenas abaixo da capa sob demanda. Use `python3 build.py --sizes` para conferir o peso dos arquivos.
+- Os valores sobre as imagens vêm do cálculo da receita. A opção **Movimento da câmera** e a preferência de movimento reduzido do sistema controlam o deslocamento sutil das imagens durante a rolagem.
+- Para abrir a prévia local, rode `python3 -m http.server 8768 --bind 127.0.0.1 --directory docs` e abra `http://127.0.0.1:8768/pt/`.
+- As primeiras composições vetoriais ficam em `src/scenes/` e o histórico do projeto visual em `design/jornada/`. As fotos documentais e seus créditos continuam em `src/photos/`.
 
 ## Pendências
 
-- "Ver o gesto" (coreografias sobre a cena) adiado: as animações do antigo player eram em estilo plano e não combinam com a pintura.
-- Termos do glossário sublinhados no texto das etapas.
-- Imagens OG e de receita (`--images`) redesenhadas com a ilustração (as atuais continuam válidas).
+- Regenerar as imagens de compartilhamento e de dados estruturados (`python3 build.py --images`).
 - Wake Lock durante a sessão inteira (hoje só no timer).
 - Índice em folha com busca no mobile (hoje uma lista simples num `<dialog>`).
-- Desligar `#paint` por aparelho (`deviceMemory`) só se a medição em aparelho real pedir.
-- Panetti e potes são desenhados pelo JS: sem JS a bandeja aparece vazia.

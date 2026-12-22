@@ -15,63 +15,192 @@
     "name": "New York",
     "panel.note": "Valores padrão = versão 0.1, consolidada de receitas clássicas e ainda não testada. Ficam salvos neste navegador.",
     "panel.reset": "Restaurar v0.1",
-    "recipe.sub": "Quantidades totais da massa. Massa direta: todos os ingredientes entram na mesma mistura.",
+    "recipe.sub": "Quantidades totais da massa. Todos os ingredientes entram na mesma mistura.",
     "recipe.balls": "Bolas",
     "ing.flour": "Farinha forte (Caputo Manitoba Oro)",
     "oven.note": "Faixa dourada: 1–1,5 min, hora da primeira volta. Faixa verde: 5–7 min, ponto esperado.",
-    "rules.h2": "Regras da versão 0.1",
-    "rules.sub": "Ponto de partida, ainda sem fornada. Depois do primeiro teste, estas regras viram lições.",
+    "rules.h2": "O que mais importa",
+    "rules.sub": "Receita v0.1, ainda sem fornada. É um ponto de partida, que muda depois do primeiro teste.",
     "sched.panh": "Bolas na geladeira",
-    "ask.h1": "Pizza *New York*: quanta vai sair?",
-    "ask.lead": "Duas respostas e a bancada se arma para você.",
-    "ask.sub": "36 h de geladeira · 63% de hidratação",
-    "cold.frio.h": "Geladeira · um dia e meio",
-    "cold.frio.p": "As bolas descansam tampadas e a massa amadurece no frio."
+    "ask.h1": "Sua primeira pizza *New York*",
+    "ask.lead": "O site calcula as quantidades e avisa quando começar.",
+    "ask.sub": "36 h de frio · 350 °C",
+    "cold.frio.h": "Por hoje é só",
+    "cold.frio.p": "As bolas ficam tampadas na geladeira e a massa amadurece sozinha.",
+    "plano.h": "Pouco trabalho, muita geladeira",
+    "plano.p": "A massa passa quase todo o tempo sozinha na geladeira. O seu trabalho soma cerca de 1 h 30."
   },
   "rules": [
     "Use farinha forte, com 13% de proteína ou mais.",
-    "Água fria: a massa vai passar 1 dia e meio na geladeira.",
-    "Sove de verdade: a New York precisa de glúten forte.",
-    "Azeite só depois da primeira sova.",
-    "Pouco fermento: a geladeira faz o trabalho.",
-    "Tire a massa da geladeira 2 h antes.",
-    "Massa gelada não abre: espere.",
-    "Sem rolo: abra com as mãos e os nós dos dedos.",
-    "Molho cru, liso e espesso.",
-    "Muçarela de baixa umidade, ralada.",
-    "Queijo quase até a borda.",
-    "Forno mais brando que o da napolitana.",
+    "Tire a massa da geladeira 2 h antes. Massa gelada não abre.",
+    "Antes de lançar, confira se a pizza desliza inteira na pá.",
+    "Sove até a massa passar no teste da janela.",
+    "Use água fria: a massa vai passar 1 dia e meio na geladeira.",
+    "Use muçarela de baixa umidade, ralada.",
+    "Coloque o azeite só depois da primeira sova.",
+    "Use pouco fermento: a geladeira faz o trabalho.",
+    "Não use rolo: abra com as mãos e os nós dos dedos.",
+    "Deixe o molho cru, liso e espesso.",
+    "Espalhe o queijo quase até a borda.",
+    "Asse em calor mais brando que o da napolitana.",
     "Gire a pizza a cada minuto.",
     "Finalize com parmesão, orégano e pimenta.",
-    "A fatia tem que dobrar sem quebrar.",
-    "Mude uma variável por vez."
+    "Confira a fatia: ela deve dobrar sem quebrar.",
+    "Mude uma coisa por vez."
   ],
   "glossary": [
     [
+      "forte",
       "Farinha forte",
       "Farinha com 13–15% de proteína (como a Caputo Manitoba Oro). Forma mais glúten e dá a mordida da New York."
     ],
     [
+      "frio",
       "Fermentação a frio",
       "Deixar as bolas 1 a 3 dias na geladeira. O fermento trabalha devagar e a massa ganha sabor e elasticidade."
     ],
     [
+      "janela",
       "Teste da janela",
       "Esticar um pedaço de massa até virar uma membrana fina sem rasgar. Sinal de que o glúten está pronto."
     ],
     [
+      "mucarela",
       "Muçarela de baixa umidade",
       "A muçarela firme, de bloco, que se rala. Derrete sem soltar água, ao contrário da fresca."
     ],
     [
+      "fold",
       "Fold",
       "Dobrar a fatia ao meio no sentido do comprimento para comer em pé, do jeito nova-iorquino."
     ],
     [
+      "semola",
       "Sêmola",
-      "Farinha grossa de grão duro usada na pá. Funciona como rolamento para a pizza deslizar."
+      "Farinha grossa de trigo duro usada na pá. Ajuda a pizza a deslizar."
+    ],
+    [
+      "gluten",
+      "Glúten",
+      "A rede elástica que se forma quando a farinha é molhada e sovada. Segura o gás e dá mordida."
+    ],
+    [
+      "pa",
+      "Pá",
+      "A prancha de cabo que leva a pizza até o forno e tira de lá."
+    ],
+    [
+      "bolear",
+      "Bolear",
+      "Dar forma de bola à massa, esticando a superfície e fechando a base."
     ]
   ],
+  "plan": [
+    {
+      "day": "Dia 1",
+      "ev": 0,
+      "do": "Misture, sove, separe as bolas e leve à geladeira.",
+      "work": "45 min"
+    },
+    {
+      "day": "Dia 3",
+      "ev": 2,
+      "do": "Tire as bolas, faça o molho, aqueça o forno e asse.",
+      "work": "45 min"
+    }
+  ],
+  "kit": {
+    "picks": [
+      {
+        "name": "Tomate Pelati Mutti 400 g",
+        "kind": "Tomate italiano",
+        "qty": "{cans} × 400 g",
+        "why": "É o tomate italiano que uso e recomendo: basta bater rápido e temperar, sem cozinhar."
+      }
+    ],
+    "buy": [
+      [
+        "Farinha forte (Caputo Manitoba Oro)",
+        "{flour} g",
+        "13% de proteína ou mais"
+      ],
+      [
+        "Fermento seco instantâneo",
+        "{yeast} g",
+        ""
+      ],
+      [
+        "Açúcar",
+        "{sugar} g",
+        ""
+      ],
+      [
+        "Sal",
+        "{salt} g",
+        "para a massa; o molho leva mais 4–5 g por lata"
+      ],
+      [
+        "Azeite",
+        "{oil} g",
+        ""
+      ],
+      [
+        "Muçarela de baixa umidade",
+        "{cheeseTotal} g",
+        "a firme, de bloco"
+      ],
+      [
+        "Parmesão",
+        "",
+        "para finalizar"
+      ],
+      [
+        "Orégano seco",
+        "",
+        "para o molho e para finalizar"
+      ],
+      [
+        "Pimenta calabresa",
+        "",
+        "para finalizar"
+      ],
+      [
+        "Sêmola",
+        "",
+        "para a pá"
+      ]
+    ],
+    "tools": [
+      [
+        "Balança de 0,1 g",
+        "o fermento pesa só {yeast} g"
+      ],
+      [
+        "Tigela",
+        "para misturar e para o primeiro descanso"
+      ],
+      [
+        "Potes individuais com tampa",
+        "um para cada bola"
+      ],
+      [
+        "Pá",
+        "leva a pizza ao forno"
+      ],
+      [
+        "Forno com pedra",
+        "a pedra assa o fundo"
+      ],
+      [
+        "Grade",
+        "o fundo não amolece depois de assar"
+      ],
+      [
+        "Termômetro infravermelho",
+        "opcional, mede a pedra"
+      ]
+    ]
+  },
   "about": {
     "h2": "Sobre a Pizza New York",
     "sub": "De onde vem esta receita e o que define a pizza de Nova York.",
@@ -109,78 +238,73 @@
     ]
   },
   "js": {
-    "src": {
-      "d": "Clássico NY",
-      "a": "Adaptado",
-      "l": "Lição"
-    },
     "sched": {
       "ev": [
         [
           "Misturar e sovar",
-          "Etapas 01–04. Cerca de 2 h, com 1 h de descanso em temperatura ambiente."
+          "Etapas 01–04. Cerca de 2 h, contando 1 h de descanso fora da geladeira."
         ],
         [
           "Bolear e refrigerar",
           "Etapa 05. {panh} h a {fridge} °C."
         ],
         [
-          "Retirar as bolas",
-          "Etapa 06. Prepare molho e queijo nesse intervalo."
+          "Tirar as bolas da geladeira",
+          "Etapas 06–07. Enquanto esperam, prepare molho e queijo."
         ],
         [
           "Ligar o forno",
-          "Etapa 08. {top} °C / {bottom} °C."
+          "Etapa 08. {top} °C em cima, {bottom} °C embaixo."
         ],
         [
           "Assar",
           "Etapas 09–12. 5–7 min por pizza."
         ]
       ],
-      "past": "<b>Começo no passado.</b> Para assar nesse horário, a massa já deveria ter sido feita. Adie o forno ou reduza o tempo de geladeira.",
+      "past": "<b>O começo já passou.</b> Para assar nesse horário, a massa já deveria estar feita. Marque o forno para mais tarde ou reduza o tempo de geladeira.",
       "over36": "<b>Mais de 72 h na geladeira.</b> A massa tende a ficar ácida e fraca."
     },
     "warn": {
-      "hyd": "Hidratação diferente de 63%. Na versão 0.1, comece pelos valores padrão.",
-      "per": "Bolas de {per} g ficam fora da faixa de 280–320 g para a pedra do BIG HORN. Veja a alternativa ou ajuste a farinha.",
-      "bottom": "Inferior acima de 330 °C tende a queimar o fundo antes de o queijo dourar."
+      "hyd": "A hidratação está diferente de 63%. Na primeira vez, use os valores padrão da v0.1.",
+      "per": "Bolas de {per} g ficam fora da faixa de 280–320 g para a pedra do BIG HORN. Veja a alternativa ou mude o peso da bola.",
+      "bottom": "Resistência de baixo acima de 330 °C tende a queimar o fundo antes de o queijo dourar."
     },
     "timer": {
       "msg": [
         "Deixe a base firmar.",
         "Primeira volta: gire 90–180°.",
-        "Gire a cada ~1 min. Observe a borda e o queijo.",
-        "Janela de ponto. Confira o fundo e o queijo dourado.",
+        "Gire a cada ~1 min. Olhe a borda e o queijo.",
+        "Hora do ponto. Confira o fundo e o queijo dourado.",
         "Passou de 7 min. Se ainda está pálida, falta calor."
       ]
     },
     "diag": [
       [
-        "Fundo queima antes do queijo dourar",
-        "Reduza a resistência inferior.",
+        "O fundo queima antes de o queijo dourar",
+        "Baixe a resistência de baixo.",
         "bottom",
         -10
       ],
       [
-        "Fundo pálido e mole",
-        "Aumente a resistência inferior.",
+        "O fundo fica pálido e mole",
+        "Suba a resistência de baixo.",
         "bottom",
         10
       ],
       [
-        "Queijo branco, sem manchas douradas",
-        "Aumente a resistência superior.",
+        "O queijo fica branco, sem manchas douradas",
+        "Suba a resistência de cima.",
         "top",
         10
       ],
       [
-        "Queijo queima ou solta muito óleo",
-        "Reduza a resistência superior.",
+        "O queijo queima ou solta muito óleo",
+        "Baixe a resistência de cima.",
         "top",
         -10
       ],
       [
-        "Borda dura e seca",
+        "A borda fica dura e seca",
         "Asse mais rápido, com um pouco mais de calor, ou suba o azeite para 3%."
       ],
       [
@@ -188,8 +312,8 @@
         "Assou demais ou ficou fina demais. Tire antes ou abra um pouco menos."
       ],
       [
-        "Centro molhado",
-        "Menos molho, muçarela de baixa umidade e pedra bem quente antes de lançar."
+        "O centro fica molhado",
+        "Use menos molho, muçarela de baixa umidade e aqueça bem a pedra antes de lançar."
       ]
     ],
     "steps": [
@@ -200,71 +324,132 @@
           {
             "id": "s1",
             "t": "Misturar a massa",
-            "time": "~10 min + 20 min de descanso",
-            "src": [
-              "d",
-              "a"
-            ],
+            "work": "10 min",
+            "wait": "20 min",
+            "goal": "Juntar tudo numa massa só. O descanso hidrata a farinha e encurta a sova.",
             "li": [
-              "Misture a seco {flour} g de farinha, {yeast} g de fermento seco instantâneo (ou {yeastFresh} g de fresco, dissolvido na água) e {sugar} g de açúcar.",
+              "Misture na tigela {flour} g de [[farinha forte|forte]], {yeast} g de fermento seco instantâneo e {sugar} g de açúcar.",
               "Dissolva {salt} g de sal em {water} g de água fria (10–15 °C).",
-              "Junte a água à farinha e misture até não sobrar farinha seca.",
-              "Tampe e descanse 20 min. A farinha hidrata e a sova fica mais curta."
+              "Despeje a água na farinha.",
+              "Misture até não sobrar farinha seca.",
+              "Tampe e espere 20 min."
             ],
-            "tip": "Água fria segura a fermentação: a massa ainda vai passar 1 dia e meio na geladeira."
+            "ok": "Não há pó seco no fundo da tigela.",
+            "warn": "Não use água morna: a massa ainda vai passar muito tempo na [[geladeira|frio]].",
+            "fix": [
+              [
+                "Só tenho fermento fresco",
+                "Use {yeastFresh} g e dissolva na água."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s3",
             "t": "Sovar",
-            "time": "~8 min",
-            "src": [
-              "d"
-            ],
+            "work": "8 min",
+            "wait": "",
+            "goal": "Começar a formar o [[glúten|gluten]], a rede que dá força à massa.",
             "li": [
-              "Sove 5–6 min na bancada, sem farinha extra: empurre com a base da mão, dobre e gire um quarto de volta.",
-              "Pare quando a massa estiver formada e começando a ficar lisa. O azeite entra agora, não antes: a gordura atrapalha a formação do glúten."
-            ]
+              "Passe a massa para a bancada, sem farinha extra.",
+              "Empurre com a base da mão.",
+              "Dobre a massa sobre ela mesma.",
+              "Gire um quarto de volta.",
+              "Repita por 5–6 min."
+            ],
+            "ok": "A massa está formada e começa a ficar lisa.",
+            "warn": "Ainda não ponha o azeite: a gordura atrapalha o [[glúten|gluten]].",
+            "fix": [
+              [
+                "A massa gruda na bancada",
+                "Continue sovando, sem farinha extra."
+              ]
+            ],
+            "dia": {
+              "id": "knead",
+              "caps": [
+                "Empurre com a base da mão",
+                "Dobre a massa",
+                "Gire um quarto de volta"
+              ]
+            }
           },
           {
             "id": "s2",
-            "t": "Azeite e terminar a sova",
-            "time": "~10 min",
-            "src": [
-              "a"
-            ],
+            "t": "Juntar o azeite e terminar a sova",
+            "work": "10 min",
+            "wait": "",
+            "goal": "Deixar o [[glúten|gluten]] forte. É ele que faz a fatia dobrar e ter mordida.",
             "li": [
-              "Adicione {oil} g de azeite aos poucos e incorpore com pinça e dobras até a massa absorver tudo e parar de escorregar.",
-              "Sove mais 3–5 min, até a massa ficar lisa e elástica.",
-              "Teste da janela: estique um pedaço até formar uma membrana fina. Se rasgar logo, sove mais um pouco."
+              "Junte {oil} g de azeite aos poucos.",
+              "Aperte com os dedos em pinça e dobre.",
+              "Continue até a massa absorver tudo e parar de escorregar.",
+              "Sove mais 3–5 min.",
+              "Faça o [[teste da janela|janela]] com um pedaço."
             ],
-            "tip": "A New York precisa de mais glúten que a napolitana. É ele que deixa a fatia dobrável e com mordida."
+            "ok": "A massa está lisa, elástica e estica fina sem rasgar logo.",
+            "warn": "",
+            "fix": [
+              [
+                "Rasga logo no teste",
+                "Sove mais um pouco e teste de novo."
+              ]
+            ],
+            "dia": {
+              "id": "window",
+              "caps": [
+                "Rasgou: sove mais",
+                "Membrana fina: pronto"
+              ]
+            }
           },
           {
             "id": "s4",
             "t": "Primeiro descanso",
-            "time": "~1 h",
-            "src": [
-              "d"
-            ],
+            "work": "poucos min",
+            "wait": "1 h",
+            "goal": "Deixar a massa relaxar antes de dividir.",
             "li": [
-              "Forme uma bola, coloque numa tigela levemente untada e tampe.",
-              "Deixe 1 h em temperatura ambiente. Ela deve crescer pouco."
-            ]
+              "Forme uma bola.",
+              "Coloque numa tigela levemente untada com azeite.",
+              "Tampe.",
+              "Deixe 1 h fora da geladeira."
+            ],
+            "ok": "A massa cresceu pouco. É o esperado.",
+            "warn": "",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s5",
-            "t": "Dividir, bolear e refrigerar",
-            "time": "~15 min",
-            "src": [
-              "d",
-              "a"
-            ],
+            "t": "Dividir, bolear e gelar",
+            "work": "15 min",
+            "wait": "{panh} h",
+            "goal": "Separar uma bola por pizza e deixar o sabor se formar na [[geladeira|frio]].",
             "li": [
               "Divida em {n} bolas de {per} g (massa total {total} g).",
-              "Boleie com tensão na superfície e feche bem a base.",
-              "Potes individuais levemente untados, tampados, na geladeira por cerca de {panh} h."
+              "[[Boleie|bolear]]: leve as bordas ao centro.",
+              "Vire com a emenda para baixo.",
+              "Arraste na bancada até a superfície esticar.",
+              "Ponha cada bola num pote levemente untado e tampe.",
+              "Leve à geladeira por cerca de {panh} h."
             ],
-            "tip": "A {fridge} °C a fermentação anda mais rápido que nos 3–4 °C das receitas americanas; por isso o fermento é baixo. Se sua geladeira for mais fria, suba para 0,3%."
+            "ok": "A superfície está lisa e esticada, com a base bem fechada.",
+            "warn": "",
+            "fix": [
+              [
+                "Minha geladeira é mais fria que {fridge} °C",
+                "Suba o fermento para 0,3%. Ele é baixo porque a {fridge} °C a massa fermenta mais rápido que nos 3–4 °C das receitas americanas."
+              ]
+            ],
+            "dia": {
+              "id": "ball",
+              "caps": [
+                "Leve as bordas ao centro",
+                "Vire com a emenda para baixo",
+                "Arraste até esticar"
+              ]
+            }
           }
         ]
       },
@@ -274,100 +459,160 @@
         "items": [
           {
             "id": "s6",
-            "t": "Temperar as bolas",
-            "time": "~{outh} h fora",
-            "src": [
-              "d"
-            ],
+            "t": "Tirar as bolas da geladeira",
+            "work": "poucos min",
+            "wait": "{outh} h",
+            "goal": "Amaciar a massa para abrir sem rasgar.",
             "li": [
-              "Retire da geladeira cerca de {outh} h antes de assar, ainda no pote tampado.",
-              "Ponto: relaxada, um pouco inchada, com bolhas na lateral e macia ao toque."
+              "Tire os potes da geladeira cerca de {outh} h antes de assar.",
+              "Deixe as bolas tampadas, dentro do pote."
             ],
-            "tip": "warn|Massa gelada não abre: encolhe e rasga. Respeite o tempo fora."
+            "ok": "A massa está relaxada, um pouco inchada, macia e com bolhas na lateral.",
+            "warn": "Massa gelada não abre: encolhe e rasga. Espere o tempo todo.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s7",
             "t": "Preparar molho e queijo",
-            "time": "~15 min",
-            "src": [
-              "d"
-            ],
+            "work": "15 min",
+            "wait": "",
+            "goal": "Deixar tudo pronto antes de abrir a massa.",
             "li": [
-              "Bata rapidamente ou passe na peneira {cans} lata(s) de tomate pelado: molho liso e espesso, sem cozinhar.",
-              "Tempere com 4–5 g de sal por lata e 1 colher de chá de orégano seco. Opcional: uma pitada de açúcar e 1 dente de alho ralado.",
-              "Rale grosso {cheeseTotal} g de muçarela de baixa umidade (a firme, de bloco).",
-              "Separe parmesão ralado, orégano e pimenta calabresa para finalizar."
+              "Bata rápido ou passe na peneira o tomate pelado ({cans} × 400 g), sem cozinhar.",
+              "Tempere com 4–5 g de sal por lata e 1 colher de chá de orégano seco.",
+              "Se quiser, junte uma pitada de açúcar e 1 dente de alho ralado.",
+              "Rale grosso {cheeseTotal} g de [[muçarela de baixa umidade|mucarela]].",
+              "Separe parmesão ralado, orégano e pimenta calabresa para o final."
             ],
-            "tip": "Muçarela fresca solta água demais para os minutos de forno da New York."
+            "ok": "O molho está liso e espesso.",
+            "warn": "Não use muçarela fresca: ela solta água demais no forno desta pizza.",
+            "fix": [],
+            "dia": null
           },
           {
             "id": "s8",
-            "t": "Pré-aquecer o BIG HORN",
-            "time": "30–40 min",
-            "src": [
-              "a"
-            ],
+            "t": "Pré-aquecer o forno",
+            "work": "poucos min",
+            "wait": "30–40 min",
+            "goal": "Aquecer bem a pedra, que assa o fundo da pizza.",
             "li": [
-              "Superior em {top} °C, inferior em {bottom} °C.",
-              "Se tiver termômetro infravermelho, meça o centro da pedra: o alvo é ~290–320 °C."
+              "Ajuste a resistência de cima para {top} °C.",
+              "Ajuste a de baixo para {bottom} °C.",
+              "Espere de 30 a 40 min.",
+              "Se tiver termômetro infravermelho, meça o centro da pedra."
             ],
-            "tip": "warn|Valores iniciais, ainda não testados neste forno. Use o diagnóstico abaixo para calibrar."
+            "ok": "O centro da pedra marca cerca de 290–320 °C. Sem termômetro, espere o tempo todo.",
+            "warn": "Os valores são para o forno elétrico BIG HORN e ainda não foram testados nele.",
+            "fix": [
+              [
+                "A primeira pizza não assou bem",
+                "Use o diagnóstico no fim para ajustar o calor."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s9",
             "t": "Abrir a massa",
-            "time": "~2 min por pizza",
-            "src": [
-              "d"
-            ],
+            "work": "2 min",
+            "wait": "",
+            "goal": "Fazer um disco fino sem rolo.",
             "li": [
               "Enfarinhe bem a bola dos dois lados.",
               "Pressione o centro com as pontas dos dedos, deixando cerca de 1 cm de borda.",
-              "Levante a massa e estique sobre os nós dos dedos, girando, até ~30–32 cm.",
-              "O disco fica fino e uniforme, com o centro quase translúcido."
+              "Levante a massa e apoie nos nós dos dedos.",
+              "Estique girando até ~30–32 cm."
             ],
-            "tip": "Sem rolo. Se a massa encolher, descanse 5–10 min e continue."
+            "ok": "O disco está fino e uniforme, com o centro quase translúcido.",
+            "warn": "Não use rolo.",
+            "fix": [
+              [
+                "A massa encolhe",
+                "Deixe descansar 5–10 min e continue."
+              ]
+            ],
+            "dia": {
+              "id": "knuckles",
+              "caps": [
+                "Pressione o centro, deixe 1 cm",
+                "Estique sobre os nós dos dedos"
+              ]
+            }
           },
           {
             "id": "s10",
             "t": "Montar e lançar",
-            "time": "~1 min na pá",
-            "src": [
-              "d"
-            ],
+            "work": "1 min",
+            "wait": "",
+            "goal": "Cobrir o disco e levar à pedra.",
             "li": [
-              "Polvilhe a pá com sêmola e coloque o disco.",
+              "Polvilhe a [[pá|pa]] com [[sêmola|semola]] e coloque o disco.",
               "Espalhe {sauce} g de molho em camada fina, até ~1 cm da borda.",
               "Cubra com {cheese} g de muçarela ralada, quase até a borda.",
-              "Faça um movimento curto para os lados: a pizza tem que deslizar inteira."
-            ]
+              "Sacuda a pá de leve para os lados.",
+              "Deslize a pizza para a pedra."
+            ],
+            "ok": "A pizza desliza inteira na pá.",
+            "warn": "",
+            "fix": [
+              [
+                "A pizza não desliza",
+                "Levante a borda e jogue mais sêmola por baixo."
+              ]
+            ],
+            "dia": null
           },
           {
             "id": "s11",
             "t": "Assar e girar",
-            "time": "5–7 min",
-            "src": [
-              "a"
-            ],
+            "work": "5–7 min",
+            "wait": "",
+            "goal": "Assar por igual: crocante por baixo e flexível por cima. O forno é mais brando que o da napolitana.",
             "li": [
-              "Gire 90–180° a cada ~1 min para assar por igual.",
-              "Ponto: queijo derretido com manchas douradas e borda dourada.",
-              "Levante a borda com a pá: o fundo deve estar firme e pintado, não pálido."
+              "Gire 90–180° entre 1 e 1,5 min.",
+              "Continue girando a cada ~1 min.",
+              "Levante a borda com a [[pá|pa]] e olhe o fundo.",
+              "Tire entre 5 e 7 min."
             ],
-            "tip": "A New York assa mais devagar e mais fria que a napolitana: crocante por baixo, flexível por cima."
+            "ok": "Queijo com manchas douradas, borda dourada e fundo firme e pintado.",
+            "warn": "",
+            "fix": [
+              [
+                "Passou de 7 min e ainda está pálida",
+                "Falta calor. Ajuste pelo diagnóstico no fim."
+              ]
+            ],
+            "dia": {
+              "id": "turn",
+              "caps": [
+                "Lançou: comece a contar",
+                "1–1,5 min: primeira volta",
+                "5–7 min: pronta"
+              ]
+            }
           },
           {
             "id": "s12",
             "t": "Finalizar e fatiar",
-            "time": "~2 min",
-            "src": [
-              "d"
-            ],
+            "work": "2 min",
+            "wait": "1–2 min",
+            "goal": "Manter o fundo firme e temperar antes de comer.",
             "li": [
-              "Deixe 1–2 min numa grade para o fundo não amolecer.",
+              "Deixe 1–2 min numa grade.",
               "Finalize com parmesão, orégano e pimenta calabresa.",
-              "Corte em 6 a 8 fatias. Para comer, dobre a fatia ao meio."
-            ]
+              "Corte em 6 a 8 fatias.",
+              "Dobre a fatia ao meio para comer ([[fold|fold]])."
+            ],
+            "ok": "A fatia dobra sem quebrar.",
+            "warn": "",
+            "fix": [
+              [
+                "A fatia quebra ao dobrar",
+                "Assou demais ou ficou fina demais. Tire antes ou abra um pouco menos."
+              ]
+            ],
+            "dia": null
           }
         ]
       }
