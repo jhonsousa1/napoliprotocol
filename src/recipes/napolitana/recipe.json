@@ -11,10 +11,10 @@
   },
   "def": {
     "mode": "pizza",
-    "flour": 800,
-    "pizzas": 5,
-    "w": 270,
-    "hyd": 64,
+    "flour": 1000,
+    "pizzas": 6,
+    "w": 280,
+    "hyd": 62,
     "salt": 2.88,
     "oil": 1.5,
     "yeast": 0.1,
@@ -25,7 +25,7 @@
     "bottom": 380,
     "sauce": 65,
     "cheese": 70,
-    "pfh": 20,
+    "pfh": 24,
     "panh": 24,
     "outh": 4,
     "bake": "",
@@ -37,7 +37,7 @@
   },
   "targetSize": "30–32 cm",
   "warn": {
-    "hyd": 64,
+    "hyd": 62,
     "perMin": 255,
     "perMax": 285,
     "bottomMax": 390,
@@ -48,7 +48,7 @@
       "off": [
         "outh",
         "panh",
-        2.5,
+        3.5,
         "pfh",
         1
       ],
@@ -58,7 +58,7 @@
       "off": [
         "outh",
         "panh",
-        2.5,
+        3.5,
         "pfh"
       ],
       "cls": "cold"
@@ -67,7 +67,7 @@
       "off": [
         "outh",
         "panh",
-        2.5
+        3.5
       ],
       "cls": "work"
     },
@@ -123,7 +123,7 @@
   "ld": {
     "prepTime": "PT3H",
     "cookTime": "PT2M",
-    "totalTime": "PT52H",
+    "totalTime": "PT56H30M",
     "datePublished": "2026-10-01"
   },
   "updated": "2026-12-22",
@@ -325,11 +325,6 @@
     }
   },
   "adapt": {
-    "pfh": [
-      "fridge",
-      7,
-      20
-    ],
     "panh": [
       "fridge",
       7,

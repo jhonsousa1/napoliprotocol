@@ -48,7 +48,6 @@
     "recipe.sauceTotal": "Total sauce",
     "recipe.cheese": "Drained mozzarella",
     "sched.sub": "Adjust the fermentation times. The time you want to eat is on the first screen.",
-    "sched.pfh": "Preferment in fridge",
     "sched.panh": "Dough balls in fridge",
     "sched.outh": "Out before baking",
     "oven.timer": "Bake timer",
@@ -150,6 +149,8 @@
       "next": "Next",
       "in": "in {rel}",
       "start": "Start",
+      "soon": "The earliest you can eat is",
+      "soonWhy": "counting from now",
       "night": "<b>The start falls in the middle of the night.</b> Change when you will eat to start at a better time."
     },
     "timer": {

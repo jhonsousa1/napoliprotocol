@@ -12,8 +12,8 @@
     }
   },
   "html": {
-    "panel.note": "Os valores padrão são a versão 1.0, ajustada depois da primeira fornada. Suas mudanças ficam salvas neste navegador.",
-    "panel.reset": "Restaurar v1.0",
+    "panel.note": "Os valores padrão são os que uso e recomendo. Suas mudanças ficam salvas neste navegador.",
+    "panel.reset": "Restaurar padrão",
     "oven.note": "Faixa dourada: aos 25–30 s, veja se já dá para girar 180°. Faixa verde: 70–120 s, o ponto esperado neste forno.",
     "rules.h2": "Regras de ouro",
     "rules.sub": "Se é sua primeira pizza, guarde as seis primeiras. Elas evitam os erros mais comuns de montagem e forno.",
@@ -50,7 +50,7 @@
     "A primeira pizza serve para ajustar o forno.",
     "Fundo queimou? Na próxima fornada, menos calor embaixo e a mesma receita.",
     "Mude uma coisa importante por vez.",
-    "No começo, mantenha a hidratação em 64%.",
+    "No começo, mantenha a hidratação em 62%.",
     "Não troque a farinha Caputo 00 Pizzeria."
   ],
   "glossary": [
@@ -92,7 +92,7 @@
     [
       "hidratacao",
       "Hidratação",
-      "Quanto de água há na massa em relação à farinha. 64% são 64 g de água para cada 100 g de farinha."
+      "Quanto de água há na massa em relação à farinha. 62% são 62 g de água para cada 100 g de farinha."
     ],
     [
       "bolear",
@@ -243,7 +243,7 @@
     "steps": [
       {
         "day": "Dia 1",
-        "when": "noite",
+        "when": "pré-fermento",
         "items": [
           {
             "id": "s1",
@@ -257,7 +257,7 @@
               "Mexa até virar uma pasta grosseira, sem farinha seca.",
               "Tampe o pote.",
               "Deixe 1 h em temperatura ambiente.",
-              "Leve à geladeira ({fridge} °C) por cerca de {pfh} h."
+              "Leve à geladeira ({fridge} °C) por {pfh} h."
             ],
             "ok": "No dia seguinte: muitas bolhas, estrutura por dentro e nenhum sinal de que murchou.",
             "warn": "",
@@ -593,7 +593,7 @@
       }
     ],
     "warn": {
-      "hyd": "Hidratação diferente de 64%. Na primeira pizza, fique nos 64%.",
+      "hyd": "Hidratação diferente de 62%. Na primeira pizza, fique nos 62%.",
       "per": "As bolas de {per} g estão fora da faixa de 260–280 g. Veja a alternativa ou ajuste a farinha.",
       "bottom": "Com a resistência de baixo acima de 390 °C, o fundo queimou na primeira fornada."
     },
@@ -637,7 +637,7 @@
     ],
     "ld": {
       "name": "Pizza napolitana caseira com pré-fermento (protocolo de 3 dias)",
-      "description": "Receita de pizza napolitana com farinha Caputo 00 Pizzeria, pré-fermento, 64% de hidratação e fermentação longa na geladeira, com cronograma de 3 dias e guia de forno.",
+      "description": "Receita de pizza napolitana com farinha Caputo 00 Pizzeria, pré-fermento, 62% de hidratação e fermentação longa na geladeira, com cronograma de 3 dias e guia de forno.",
       "yield": "{n} pizzas de 30–32 cm",
       "category": "Pizza",
       "cuisine": "Italiana (napolitana)",
@@ -661,7 +661,7 @@
         ],
         [
           "Misturar a massa",
-          "Etapas 02–05. Cerca de 2 h 30 de trabalho intercalado com descansos."
+          "Etapas 02–05. Cerca de 3 h 30, a maior parte descanso."
         ],
         [
           "Dividir, bolear e refrigerar",
@@ -680,7 +680,7 @@
           "Etapas 10–12. A primeira pizza calibra o forno."
         ]
       ],
-      "past": "<b>Começo no passado.</b> Para assar nesse horário, o pré-fermento já deveria ter começado. Asse mais tarde ou reduza os tempos de geladeira.",
+      "past": "<b>Começo no passado.</b> Para assar nesse horário, o pré-fermento já deveria ter começado. Escolha um horário mais tarde.",
       "over36": "<b>Bolas há mais de 36 h na geladeira.</b> Passa do máximo da receita base."
     },
     "timer": {

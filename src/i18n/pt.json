@@ -48,7 +48,6 @@
     "recipe.sauceTotal": "Molho total",
     "recipe.cheese": "Mozzarella escorrida",
     "sched.sub": "Ajuste os tempos de fermentação. A hora de comer fica na primeira tela.",
-    "sched.pfh": "Pré-fermento na geladeira",
     "sched.panh": "Panetti na geladeira",
     "sched.outh": "Fora antes de assar",
     "oven.timer": "Cronômetro de assamento",
@@ -150,6 +149,8 @@
       "next": "Próximo",
       "in": "em {rel}",
       "start": "Comece",
+      "soon": "O mais cedo para comer é",
+      "soonWhy": "contando a partir de agora",
       "night": "<b>O começo cai de madrugada.</b> Mude a hora em que vai comer para começar em um horário melhor."
     },
     "timer": {

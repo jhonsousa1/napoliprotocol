@@ -8,7 +8,8 @@
   const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
   const el = id => document.getElementById(id);
   const on = (id, ev, fn) => { const e = el(id); if(e) e.addEventListener(ev, fn); return e; };
-  let P = Object.assign({}, DEF, store.get(LS+':p')||{});
+  const FIXED = {pfh:DEF.pfh};   // pré-fermento: sempre o tempo da receita, mesmo com valor antigo salvo
+  let P = Object.assign({}, DEF, store.get(LS+':p')||{}, FIXED);
   let done = store.get(LS+':done') || {}, shop = store.get(LS+':shop') || {};
   const fill = (s,o) => s.replace(/\{(\w+)\}/g,(m,k)=> k in o ? o[k] : m);
 
@@ -29,7 +30,9 @@
 
   function calc(){
     const ratio = 1 + P.hyd/100 + P.salt/100 + P.oil/100 + P.yeast/100 + P.sugar/100;
-    const flour = P.mode==='pizza' ? Math.round(P.pizzas*P.w/ratio/10)*10 : P.flour;
+    // por pizzas: arredonda para a dezena; a menos de 1% da farinha padrão, fica nela (6 × 280 g = 1 kg redondo)
+    const need = P.pizzas*P.w/ratio;
+    const flour = P.mode!=='pizza' ? P.flour : Math.abs(need-DEF.flour) < DEF.flour*.01 ? DEF.flour : Math.round(need/10)*10;
     const water = flour*P.hyd/100, salt = Math.round(flour*P.salt/100), oil = Math.round(flour*P.oil/100), yeast = flour*P.yeast/100, sugar = flour*P.sugar/100;
     const total = flour+water+salt+oil+yeast+sugar;
     const pfFlour = C.features.preferment ? flour*P.pf/100 : 0, pfWater = pfFlour;
@@ -72,22 +75,25 @@
     const v = {pfh:nf2.format(P.pfh), fridge:nf2.format(P.fridge), panh:nf0.format(P.panh), top:nf0.format(P.top), bottom:nf0.format(P.bottom), outh:nf2.format(P.outh)};
     const ev = C.sched.map((e,i)=>[new Date(B - e.off.reduce((a,x)=>a+(typeof x==='number'?x:P[x]),0)*H), e.cls, T.sched.ev[i][0], fill(T.sched.ev[i][1],v)]);
     evs = ev.map(e=>e[0]); agenda = ev;
-    const now = new Date(), up = ev.find(([d])=>d > now);
+    const now = new Date(), fresh = !Object.values(done).some(Boolean);
+    const late = fresh && ev[1][0] < now;   // nada feito e já não dá tempo: não aponta etapa do meio da receita
+    const up = late ? null : ev.find(([d])=>d > now);
     if(box){
       box.innerHTML = ev.map(([d,c,t,p])=>`<li><div class="when"><b>${tfmt.format(d)}</b>${dfmt.format(d)}</div><div class="what"><b>${t}</b><p>${p}</p></div></li>`).join('');
       if(up) box.children[ev.indexOf(up)].classList.add('next-ev');
     }
-    if(nx){ nx.hidden = !up;   // aria-live: só reescreve quando o texto muda
-      if(up){ const h = `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}</b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}</span>`;
+    if(nx){ nx.hidden = !up && !late;   // aria-live: só reescreve quando o texto muda
+      if(up || late){ const soon = new Date(Math.ceil((+now + (B - ev[0][0]))/H)*H);
+        const h = late ? `${T.sched.soon} <b>${dfmt.format(soon)}, ${tfmt.format(soon)}</b><span class="em">${T.sched.soonWhy}</span>` : `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}</b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}</span>`;
         if(nx.dataset.h!==h){ nx.innerHTML = h; nx.dataset.h = h; } } }
     const msgs=[];
-    if(ev[0][0] < now && !Object.values(done).some(Boolean)) msgs.push(T.sched.past);   // quem já começou não precisa do aviso
+    if(ev[0][0] < now && fresh) msgs.push(T.sched.past);   // quem já começou não precisa do aviso
     else if(ev[0][0] > now && ev[0][0].getHours() < 6) msgs.push(T.sched.night);
     if(P.panh>C.warn.panhMax) msgs.push(T.sched.over36);
     if(warn){warn.innerHTML = msgs.join('<br>'); warn.hidden = !msgs.length;}
     // horário e selo "agora" em cada cartão; "faltam …" nos interlúdios
     let cur = -1; evs.forEach((d,i)=>{ if(d<=now) cur=i });
-    if(cur===evs.length-1 && now-evs[cur] > 3*H) cur = -1;
+    if(late || (cur===evs.length-1 && now-evs[cur] > 3*H)) cur = -1;
     whens.forEach(w=>{const i=+w.dataset.when, d=evs[i]; if(!d) return; const day = w.closest('.days, .day-h') ? dfmt : wfmt;   // plano e início de dia mostram a data
       w.textContent = `${day.format(d).replace('.','')} ${tfmt.format(d)}`;
       const nw = w.parentElement.querySelector('.now'); if(nw) nw.hidden = i!==cur});
@@ -135,7 +141,7 @@
   }
 
   // ---------- Campos de ajuste ----------
-  const map = {flour:'p-flour',pizzas:'p-pizzas',w:'p-w',hyd:'p-hyd',salt:'p-salt',oil:'p-oil',yeast:'p-yeast',sugar:'p-sugar',pf:'p-pf',fridge:'p-fridge',top:'p-top',bottom:'p-bottom',sauce:'p-sauce',cheese:'p-cheese',pfh:'p-pfh',panh:'p-panh',outh:'p-outh',bake:'p-bake',room:'p-room'};
+  const map = {flour:'p-flour',pizzas:'p-pizzas',w:'p-w',hyd:'p-hyd',salt:'p-salt',oil:'p-oil',yeast:'p-yeast',sugar:'p-sugar',pf:'p-pf',fridge:'p-fridge',top:'p-top',bottom:'p-bottom',sauce:'p-sauce',cheese:'p-cheese',panh:'p-panh',outh:'p-outh',bake:'p-bake',room:'p-room'};
   for(const k in map) if(!el(map[k])) delete map[k];   // campos que a receita não usa
   function syncInputs(){ for(const k in map){const i=el(map[k]); if(document.activeElement!==i) i.value = P[k]} setMode(P.mode,false) }
   for(const k in map){
@@ -254,7 +260,7 @@
       const L=store.get(LOGK)||[]; L.unshift({at:Date.now(), p:Object.assign({},P,{bake:undefined}), stone:n('lStone'), dough:n('lDough'), diag:lastDiag, note:el('lNote').value.trim()});
       store.set(LOGK,L.slice(0,30)); logF.reset(); logM.textContent=T.log.saved; renderLog()});
     logL.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const L=store.get(LOGK)||[];
-      if(b.dataset.use){const keep=P.bake; P=Object.assign({},DEF,L[+b.dataset.use].p,{bake:keep}); store.set(LS+':p',P); syncInputs(); render(); logM.textContent=T.log.used}
+      if(b.dataset.use){const keep=P.bake; P=Object.assign({},DEF,L[+b.dataset.use].p,{bake:keep},FIXED); store.set(LS+':p',P); syncInputs(); render(); logM.textContent=T.log.used}
       else if(b.dataset.del && confirm(T.log.delAsk)){L.splice(+b.dataset.del,1); store.set(LOGK,L); renderLog()}});
     renderLog();
   }

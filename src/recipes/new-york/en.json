@@ -261,7 +261,7 @@
           "Steps 09–12. 5–7 min per pizza."
         ]
       ],
-      "past": "<b>The start time has passed.</b> To bake then, the dough should already be made. Set a later bake or shorten the fridge time.",
+      "past": "<b>The start time has passed.</b> To bake then, the dough should already be made. Pick a later time.",
       "over36": "<b>More than 72 h in the fridge.</b> The dough tends to turn sour and weak."
     },
     "warn": {
