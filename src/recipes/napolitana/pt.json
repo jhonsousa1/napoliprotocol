@@ -28,7 +28,7 @@
     "cold.frio2.h": "Pronto por hoje",
     "cold.frio2.p": "As bolas descansam tampadas, crescem devagar e ganham sabor. Quanto mais frio, mais lenta a fermentação.",
     "plano.h": "3 dias, pouco trabalho",
-    "plano.p": "A massa passa quase todo o tempo na geladeira. Seu trabalho soma pouco mais de 2 h, divididas entre os dias."
+    "plano.p": "A massa passa quase todo o tempo na geladeira. Seu trabalho soma pouco mais de 2 h, em três dias seguidos, sempre perto do mesmo horário."
   },
   "rules": [
     "Massa pegajosa na mistura não recebe farinha.",
@@ -406,7 +406,7 @@
             "fix": [
               [
                 "Quanto tempo deixar na geladeira",
-                "A receita base pede 24–36 h a 5 °C. A {fridge} °C a fermentação anda mais rápido, então avalie pela aparência."
+                "A receita base pede 24–36 h a 5 °C. A {fridge} °C a fermentação anda mais rápido e cerca de {panh} h têm funcionado. Avalie pela aparência."
               ]
             ],
             "dia": {
@@ -438,6 +438,10 @@
             "ok": "Cresceu, tem muitas bolhas pequenas e algumas maiores, lateral aerada, mantém o formato, não murchou e está relaxada. Em pote de 1 L, a massa chega à metade.",
             "warn": "Não faça a bola de novo. Isso expulsa o gás da fermentação.",
             "fix": [
+              [
+                "Não vou assar tudo hoje",
+                "Asse metade e deixe as outras bolas na geladeira, tampadas, para o dia seguinte. Tire cerca de {outh} h antes de assar."
+              ],
               [
                 "Está mais quente que o normal",
                 "Com mais calor, deixe menos tempo fora."

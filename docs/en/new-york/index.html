@@ -424,7 +424,7 @@ html.mo dialog[open]{animation:drawer .28s var(--ease)}
 .hero-inner h1{text-shadow:0 2px 16px rgb(0 0 0/.75)}
 .open .tags{display:none}
 .hero-inner{width:min(100%,34rem);margin-inline:auto}
-.hero-inner h1{--h:clamp(4rem,min(21vw,13svh),9rem)}
+.hero-inner h1{--h:clamp(4rem,min(21vw,13svh),8.2rem)}
 .ask > .q{grid-column:1/-1}
 .tile:not(.open,.cold){display:flex;flex-direction:column}
 .tile:not(.open,.cold) .scene{order:-1;position:relative;top:auto;align-self:stretch;height:clamp(208px,58vw,420px)}
@@ -451,11 +451,11 @@ html.mo dialog[open]{animation-name:sheet}
 .pick .qty{grid-area:1/2;border:0;padding:0;margin:0;font-size:1.5rem}
 .pick .name{font-size:2.125rem}
 }
-@media (min-width:601px) and (max-width:900px) and (min-height:900px){
+@media (min-width:601px) and (max-width:1000px) and (min-height:900px){
 .open{--pt:20px;align-items:end}
-.open .scene img{inset:0 0 auto;height:72%;object-position:70% 50%}
+.open .scene img{inset:0 0 auto;height:calc(100% - 440px);object-position:70% 50%}
 .hero-inner .lead{display:block}
-.open .scene::after{background:linear-gradient(transparent 4%,rgb(18 20 22/.6) 13%,rgb(18 20 22/.8) 20%,rgb(18 20 22/.9) 46%,var(--paper) 72%)}
+.open .scene::after{background:linear-gradient(transparent calc(100% - 760px),rgb(18 20 22/.66) calc(100% - 640px),rgb(18 20 22/.86) calc(100% - 560px),var(--paper) calc(100% - 450px))}
 }
 @media (max-width:420px){
 .ask{gap:10px}
@@ -733,7 +733,7 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
       <p class="fine">Adjust the fermentation times. The time you want to eat is on the first screen.</p>
       <div class="field"><label for="p-panh">Dough balls in fridge</label><div class="inp"><input id="p-panh" type="number" min="12" max="72" step="1"><span>h</span></div></div>
       <div class="field"><label for="p-outh">Out before baking</label><div class="inp"><input id="p-outh" type="number" min="1" max="8" step="0.5"><span>h</span></div></div>
-      <p class="fine">Changing the fridge or room temperature recalculates the fermentation times; you can still edit them by hand.</p>
+      <p class="fine">Changing the fridge or room temperature recalculates the times. The plan may also keep the dough balls in the fridge longer so no step falls in the middle of the night.</p>
     </details>
     <details id="adj-recipe"><summary>Full recipe</summary>
       <p><a class="next" href="#tabela" data-close-adj="">See the full table ↓</a></p>
@@ -753,7 +753,7 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
   </form>
 </dialog>
 
-<script>window.__T={"locale": "en-US", "test": "test", "rel": {"d": "{d} d {h} h", "h": "{h} h {m}", "m": "{m} min"}, "sched": {"empty": "Enter a date and time to bake.", "next": "Next", "in": "in {rel}", "start": "Start", "soon": "The earliest you can eat is", "soonWhy": "counting from now", "night": "<b>The start falls in the middle of the night.<\/b> Change when you will eat to start at a better time.", "ev": [["Mix and knead", "Steps 01–04. About 2 h, including a 1 h rest out of the fridge."], ["Ball and refrigerate", "Step 05. {panh} h at {fridge} °C."], ["Take the balls out of the fridge", "Steps 06–07. While they wait, make the sauce and cheese."], ["Turn on the oven", "Step 08. {top} °C top, {bottom} °C bottom."], ["Bake", "Steps 09–12. 5–7 min per pizza."]], "past": "<b>The start time has passed.<\/b> To bake then, the dough should already be made. Pick a later time.", "over36": "<b>More than 72 h in the fridge.<\/b> The dough tends to turn sour and weak."}, "timer": {"idle": "Launch the pizza and start.", "start": "Start", "pause": "Pause", "resume": "Resume", "msg": ["Let the base set.", "First turn: rotate 90–180°.", "Turn every ~1 min. Watch the rim and the cheese.", "Time to check. Look at the base and the browned cheese.", "Past 7 min. If it's still pale, it needs more heat."]}, "lower": "bottom", "upper": "top", "diagCur": "Current: {lbl} {cur} °C. Suggestion for the next pizza: {nv}. Small steps; change only this variable.", "apply": "Apply {v} °C", "applied": "Applied", "resume": "Continue · step {n}", "pos": "{day} · step {n} of {N}", "barSum": "{flour} g · {n} pizzas", "left": "Come back {when} · {rel} to go", "start": "scroll to read", "epiSub": "rules and glossary", "now": "now", "prologue": "Getting ready", "epilogue": "To keep", "start0": "Start", "cold": "Fridge", "log": {"empty": "No bakes recorded yet.", "use": "Use these settings", "del": "Delete", "delAsk": "Delete this entry?", "saved": "Bake saved.", "used": "Settings applied.", "top": "Top", "bottom": "Bottom", "stone": "stone", "dough": "dough"}, "askSum": "≈ {flour} g of flour · total dough {total} g", "result": "Result", "warn": {"hyd": "Hydration differs from 63%. The first time, use the v0.1 defaults.", "per": "Dough balls of {per} g are outside the 280–320 g range for the BIG HORN stone. See the alternative or change the ball weight.", "bottom": "A bottom element above 330 °C tends to burn the base before the cheese browns."}, "diag": [["The base burns before the cheese browns", "Lower the bottom element.", "bottom", -10], ["The base stays pale and soft", "Raise the bottom element.", "bottom", 10], ["The cheese stays white, with no browned spots", "Raise the top element.", "top", 10], ["The cheese burns or gets very oily", "Lower the top element.", "top", -10], ["The rim is hard and dry", "Bake faster with a little more heat, or raise the oil to 3%."], ["The slice cracks when folded", "Overbaked or stretched too thin. Pull it earlier or stretch a little less."], ["The centre is wet", "Use less sauce, low-moisture mozzarella and heat the stone well before launching."]], "ld": {"name": "Homemade New York-style pizza (36-hour cold-fermented dough)", "description": "New York-style pizza recipe with strong flour, 63% hydration, olive oil and sugar, a 36-hour cold ferment, uncooked sauce and low-moisture mozzarella.", "yield": "{n} pizzas, ~32 cm", "category": "Pizza", "cuisine": "American (New York)", "keywords": "new york style pizza, new york pizza recipe, ny style pizza dough, new york pizza dough, homemade pizza, cold ferment pizza dough", "toppings": ["{sauce} g seasoned uncooked tomato sauce", "{cheese} g shredded low-moisture mozzarella", "Grated Parmesan, dried oregano and chili flakes to taste"], "url": "https://napoliprotocol.com/en/new-york/", "inLanguage": "en", "images": ["https://napoliprotocol.com/img/recipe-new-york-en-1x1.png", "https://napoliprotocol.com/img/recipe-new-york-en-4x3.png", "https://napoliprotocol.com/img/recipe-new-york-en-16x9.png"]}, "cfg": {"id": "new-york", "targetSize": "~32 cm", "bakeAt": 13, "def": {"mode": "pizza", "flour": 530, "pizzas": 3, "w": 300, "hyd": 63, "salt": 2, "oil": 2.5, "yeast": 0.2, "sugar": 1.5, "pf": 0, "fridge": 7, "top": 350, "bottom": 300, "sauce": 90, "cheese": 120, "pfh": 0, "panh": 36, "outh": 2, "bake": "", "room": 24}, "ls": "newyork-v1", "features": {"preferment": false, "sugar": true}, "warn": {"hyd": 63, "perMin": 280, "perMax": 320, "bottomMax": 330, "panhMax": 72}, "sched": [{"off": ["outh", "panh", 2], "cls": "work"}, {"off": ["outh", "panh"], "cls": "cold"}, {"off": ["outh"], "cls": "work"}, {"off": [0.75], "cls": "hot"}, {"off": [], "cls": "hot"}], "timer": {"max": 480, "turn": [60, 90], "ok": [300, 420], "marks": [60, 90, 300, 420], "ticks": [0, 120, 240, 360, 480]}, "ld": {"prepTime": "PT1H30M", "cookTime": "PT7M", "totalTime": "PT40H", "datePublished": "2026-10-24"}, "adapt": {"panh": ["fridge", 7, 36], "outh": ["room", 24, 2]}, "journey": [{"id": "abertura", "kind": "open", "n": 0, "title": "Start", "ev": -1, "day": ""}, {"id": "plano", "kind": "plan", "n": 0, "title": "Little work, long chill", "ev": -1, "day": ""}, {"id": "mise", "kind": "mise", "n": 0, "title": "Before you start", "ev": -1, "day": ""}, {"id": "s1", "kind": "step", "n": 1, "title": "Mix the dough", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s3", "kind": "step", "n": 2, "title": "Knead", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s2", "kind": "step", "n": 3, "title": "Add the oil and finish kneading", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s4", "kind": "step", "n": 4, "title": "First rest", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s5", "kind": "step", "n": 5, "title": "Divide, ball and chill", "ev": 1, "day": "Day 1 · mixing and kneading"}, {"id": "frio", "kind": "cold", "n": 0, "title": "That's it for today", "ev": 1, "day": "Day 1 · mixing and kneading"}, {"id": "s6", "kind": "step", "n": 6, "title": "Take the balls out of the fridge", "ev": 2, "day": "Day 3 · oven"}, {"id": "s7", "kind": "step", "n": 7, "title": "Prepare sauce and cheese", "ev": 2, "day": "Day 3 · oven"}, {"id": "s8", "kind": "step", "n": 8, "title": "Preheat the oven", "ev": 3, "day": "Day 3 · oven"}, {"id": "s9", "kind": "step", "n": 9, "title": "Stretch the dough", "ev": 4, "day": "Day 3 · oven"}, {"id": "s10", "kind": "step", "n": 10, "title": "Top and launch", "ev": 4, "day": "Day 3 · oven"}, {"id": "s11", "kind": "step", "n": 11, "title": "Bake and turn", "ev": 4, "day": "Day 3 · oven"}, {"id": "s12", "kind": "step", "n": 12, "title": "Finish and slice", "ev": 4, "day": "Day 3 · oven"}, {"id": "resultado", "kind": "end", "n": 0, "title": "How did it turn out?", "ev": -1, "day": ""}], "recipes": [{"id": "napolitana", "path": "/en/", "ls": "napolitana-v1", "name": "Neapolitan", "w": 280}, {"id": "new-york", "path": "/en/new-york/", "ls": "newyork-v1", "name": "New York", "w": 300}]}};</script>
+<script>window.__T={"locale": "en-US", "test": "test", "rel": {"d": "{d} d {h} h", "h": "{h} h {m}", "m": "{m} min"}, "sched": {"empty": "Enter a date and time to bake.", "next": "Next", "in": "in {rel}", "start": "Start", "soon": "The earliest you can eat is", "night": "<b>One step falls in the middle of the night.<\/b> Choose to eat later.", "ev": [["Mix and knead", "Steps 01–04. About 2 h, including a 1 h rest out of the fridge."], ["Ball and refrigerate", "Step 05. {panh} h at {fridge} °C."], ["Take the balls out of the fridge", "Steps 06–07. While they wait, make the sauce and cheese."], ["Turn on the oven", "Step 08. {top} °C top, {bottom} °C bottom."], ["Bake", "Steps 09–12. 5–7 min per pizza."]], "past": "<b>The start time has passed.<\/b> To bake then, the dough should already be made. Pick a later time.", "over36": "<b>More than 72 h in the fridge.<\/b> The dough tends to turn sour and weak."}, "timer": {"idle": "Launch the pizza and start.", "start": "Start", "pause": "Pause", "resume": "Resume", "msg": ["Let the base set.", "First turn: rotate 90–180°.", "Turn every ~1 min. Watch the rim and the cheese.", "Time to check. Look at the base and the browned cheese.", "Past 7 min. If it's still pale, it needs more heat."]}, "lower": "bottom", "upper": "top", "diagCur": "Current: {lbl} {cur} °C. Suggestion for the next pizza: {nv}. Small steps; change only this variable.", "apply": "Apply {v} °C", "applied": "Applied", "resume": "Continue · step {n}", "pos": "{day} · step {n} of {N}", "barSum": "{flour} g · {n} pizzas", "left": "Come back {when} · {rel} to go", "start": "scroll to read", "epiSub": "rules and glossary", "now": "now", "prologue": "Getting ready", "epilogue": "To keep", "start0": "Start", "cold": "Fridge", "log": {"empty": "No bakes recorded yet.", "use": "Use these settings", "del": "Delete", "delAsk": "Delete this entry?", "saved": "Bake saved.", "used": "Settings applied.", "top": "Top", "bottom": "Bottom", "stone": "stone", "dough": "dough"}, "askSum": "≈ {flour} g of flour · total dough {total} g", "result": "Result", "warn": {"hyd": "Hydration differs from 63%. The first time, use the v0.1 defaults.", "per": "Dough balls of {per} g are outside the 280–320 g range for the BIG HORN stone. See the alternative or change the ball weight.", "bottom": "A bottom element above 330 °C tends to burn the base before the cheese browns."}, "diag": [["The base burns before the cheese browns", "Lower the bottom element.", "bottom", -10], ["The base stays pale and soft", "Raise the bottom element.", "bottom", 10], ["The cheese stays white, with no browned spots", "Raise the top element.", "top", 10], ["The cheese burns or gets very oily", "Lower the top element.", "top", -10], ["The rim is hard and dry", "Bake faster with a little more heat, or raise the oil to 3%."], ["The slice cracks when folded", "Overbaked or stretched too thin. Pull it earlier or stretch a little less."], ["The centre is wet", "Use less sauce, low-moisture mozzarella and heat the stone well before launching."]], "ld": {"name": "Homemade New York-style pizza (36-hour cold-fermented dough)", "description": "New York-style pizza recipe with strong flour, 63% hydration, olive oil and sugar, a 36-hour cold ferment, uncooked sauce and low-moisture mozzarella.", "yield": "{n} pizzas, ~32 cm", "category": "Pizza", "cuisine": "American (New York)", "keywords": "new york style pizza, new york pizza recipe, ny style pizza dough, new york pizza dough, homemade pizza, cold ferment pizza dough", "toppings": ["{sauce} g seasoned uncooked tomato sauce", "{cheese} g shredded low-moisture mozzarella", "Grated Parmesan, dried oregano and chili flakes to taste"], "url": "https://napoliprotocol.com/en/new-york/", "inLanguage": "en", "images": ["https://napoliprotocol.com/img/recipe-new-york-en-1x1.png", "https://napoliprotocol.com/img/recipe-new-york-en-4x3.png", "https://napoliprotocol.com/img/recipe-new-york-en-16x9.png"]}, "cfg": {"id": "new-york", "targetSize": "~32 cm", "bakeAt": 13, "def": {"mode": "pizza", "flour": 530, "pizzas": 3, "w": 300, "hyd": 63, "salt": 2, "oil": 2.5, "yeast": 0.2, "sugar": 1.5, "pf": 0, "fridge": 7, "top": 350, "bottom": 300, "sauce": 90, "cheese": 120, "pfh": 0, "panh": 36, "outh": 2, "bake": "", "room": 24}, "ls": "newyork-v1", "features": {"preferment": false, "sugar": true}, "warn": {"hyd": 63, "perMin": 280, "perMax": 320, "bottomMax": 330, "panhMax": 72}, "sched": [{"off": ["outh", "panh", 2], "cls": "work"}, {"off": ["outh", "panh"], "cls": "cold"}, {"off": ["outh"], "cls": "work"}, {"off": [0.75], "cls": "hot"}, {"off": [], "cls": "hot"}], "timer": {"max": 480, "turn": [60, 90], "ok": [300, 420], "marks": [60, 90, 300, 420], "ticks": [0, 120, 240, 360, 480]}, "ld": {"prepTime": "PT1H30M", "cookTime": "PT7M", "totalTime": "PT40H", "datePublished": "2026-10-24"}, "adapt": {"panh": ["fridge", 7, 36], "outh": ["room", 24, 2]}, "old": {}, "journey": [{"id": "abertura", "kind": "open", "n": 0, "title": "Start", "ev": -1, "day": ""}, {"id": "plano", "kind": "plan", "n": 0, "title": "Little work, long chill", "ev": -1, "day": ""}, {"id": "mise", "kind": "mise", "n": 0, "title": "Before you start", "ev": -1, "day": ""}, {"id": "s1", "kind": "step", "n": 1, "title": "Mix the dough", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s3", "kind": "step", "n": 2, "title": "Knead", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s2", "kind": "step", "n": 3, "title": "Add the oil and finish kneading", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s4", "kind": "step", "n": 4, "title": "First rest", "ev": 0, "day": "Day 1 · mixing and kneading"}, {"id": "s5", "kind": "step", "n": 5, "title": "Divide, ball and chill", "ev": 1, "day": "Day 1 · mixing and kneading"}, {"id": "frio", "kind": "cold", "n": 0, "title": "That's it for today", "ev": 1, "day": "Day 1 · mixing and kneading"}, {"id": "s6", "kind": "step", "n": 6, "title": "Take the balls out of the fridge", "ev": 2, "day": "Day 3 · oven"}, {"id": "s7", "kind": "step", "n": 7, "title": "Prepare sauce and cheese", "ev": 2, "day": "Day 3 · oven"}, {"id": "s8", "kind": "step", "n": 8, "title": "Preheat the oven", "ev": 3, "day": "Day 3 · oven"}, {"id": "s9", "kind": "step", "n": 9, "title": "Stretch the dough", "ev": 4, "day": "Day 3 · oven"}, {"id": "s10", "kind": "step", "n": 10, "title": "Top and launch", "ev": 4, "day": "Day 3 · oven"}, {"id": "s11", "kind": "step", "n": 11, "title": "Bake and turn", "ev": 4, "day": "Day 3 · oven"}, {"id": "s12", "kind": "step", "n": 12, "title": "Finish and slice", "ev": 4, "day": "Day 3 · oven"}, {"id": "resultado", "kind": "end", "n": 0, "title": "How did it turn out?", "ev": -1, "day": ""}], "recipes": [{"id": "napolitana", "path": "/en/", "ls": "napolitana-v1", "name": "Neapolitan", "w": 280}, {"id": "new-york", "path": "/en/new-york/", "ls": "newyork-v1", "name": "New York", "w": 300}]}};</script>
 <script>
 /* NapoliProtocol · estado, cálculo e ferramentas (parâmetros, cronograma, "feito", timer, diagnóstico, tema, JSON-LD).
    Roda também sob ?prerender. A câmera, a abertura e a navegação ficam em journey.js. */
@@ -765,9 +765,12 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
   const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
   const el = id => document.getElementById(id);
   const on = (id, ev, fn) => { const e = el(id); if(e) e.addEventListener(ev, fn); return e; };
-  const FIXED = {pfh:DEF.pfh};   // pré-fermento: sempre o tempo da receita, mesmo com valor antigo salvo
-  let P = Object.assign({}, DEF, store.get(LS+':p')||{}, FIXED);
+  const FIXED = {pfh:DEF.pfh, v:2};   // pré-fermento: sempre o tempo da receita, mesmo com valor antigo salvo
   let done = store.get(LS+':done') || {}, shop = store.get(LS+':shop') || {};
+  const saved = store.get(LS+':p') || {};
+  const idle = !Object.values(done).some(Boolean);
+  if(!saved.v) for(const k in C.old) if(saved[k]===C.old[k] && (idle || k==='panh')) delete saved[k];   // padrão antigo salvo vira o novo; com massa em andamento, só o tempo muda
+  let P = Object.assign({}, DEF, saved, FIXED);
   const fill = (s,o) => s.replace(/\{(\w+)\}/g,(m,k)=> k in o ? o[k] : m);
 
   const nf0 = new Intl.NumberFormat(T.locale,{maximumFractionDigits:0});
@@ -784,6 +787,23 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
   }
   function toLocalInput(t){const z=n=>String(n).padStart(2,'0');return `${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}T${z(t.getHours())}:${z(t.getMinutes())}`}
   if(!(new Date(P.bake) > Date.now() - 12*3600e3)) P.bake = nextDefaultBake();   // vazia, inválida ou vencida
+
+  // ---------- Tempo de geladeira das bolas ----------
+  // Conta para trás a partir da refeição; se a massa cair fora de 8h–23h30, recua para a noite anterior e a geladeira absorve a diferença.
+  const H = 3600e3, WORK = C.sched.map(e=>e.off).find(o=>o.length===3 && o[1]==='panh')[2];
+  function ballHours(B){
+    const out = B - P.outh*H, s = new Date(out - (P.panh+WORK)*H), h = s.getHours() + s.getMinutes()/60, last = 23.5 - WORK;
+    if(isNaN(s) || (h>=8 && h<=last)) return P.panh;
+    if(h<8) s.setDate(s.getDate()-1);
+    s.setHours(Math.floor(last), last%1*60, 0, 0);
+    return (out - s)/H - WORK;
+  }
+  const startOf = B => { const v = Object.assign({}, P, {panh:ballHours(B)}); return B - C.sched[0].off.reduce((a,x)=>a+(typeof x==='number'?x:v[x]),0)*H; };
+  function soonest(){   // primeira hora cheia, entre 11h e 22h, com começo ainda no futuro
+    const t = new Date(); t.setMinutes(0,0,0);
+    do t.setHours(t.getHours()+1); while(t.getHours()<11 || t.getHours()>22 || startOf(t) < Date.now());
+    return t;
+  }
 
   function calc(){
     const ratio = 1 + P.hyd/100 + P.salt/100 + P.oil/100 + P.yeast/100 + P.sugar/100;
@@ -802,7 +822,7 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
        `${nF} × ${P.w} g + ${T.test} ${g(rem)} g` : (n>1 && Math.abs(per-P.w)>8 ? `${n+ (per>P.w?1:-1)} × ${g(total/(n+(per>P.w?1:-1)))} g` : '—');
     const sauceTotal = n*P.sauce, cheeseTotal = n*P.cheese, cans = Math.max(1, Math.ceil(sauceTotal/400));
     return {flour, water, salt, oil, yeast, sugar, total, pfFlour, pfWater, pfTotal:pfFlour+pfWater+yeast, finFlour, finWater, yeastFresh:yeast*3, waterT, room:P.room, n, per, alt, sauceTotal, cheeseTotal, cans,
-      canSalt: cans*4+'–'+cans*5, top:P.top, bottom:P.bottom, fridge:P.fridge, pfh:P.pfh, panh:P.panh, outh:P.outh, sauce:P.sauce, cheese:P.cheese,
+      canSalt: cans*4+'–'+cans*5, top:P.top, bottom:P.bottom, fridge:P.fridge, pfh:P.pfh, panh:ballHours(new Date(P.bake)), outh:P.outh, sauce:P.sauce, cheese:P.cheese,
       hydPct:pct(P.hyd), saltPct:pct(P.salt), oilPct:pct(P.oil), yeastPct:pct(P.yeast), sugarPct:pct(P.sugar), w:P.w, pizzaFlour:P.mode==='pizza'};
   }
 
@@ -828,9 +848,9 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
     if(times) times.hidden = PRE || isNaN(B);
     const whens = document.querySelectorAll('[data-when]'), lefts = document.querySelectorAll('[data-left]');
     if(isNaN(B)){ evs = null; agenda = []; if(nx) nx.hidden = true; if(warn){warn.textContent = T.sched.empty; warn.hidden = PRE} if(box) box.innerHTML=''; whens.forEach(w=>w.textContent=''); lefts.forEach(w=>w.textContent=''); return }
-    const H = 3600e3;
-    const v = {pfh:nf2.format(P.pfh), fridge:nf2.format(P.fridge), panh:nf0.format(P.panh), top:nf0.format(P.top), bottom:nf0.format(P.bottom), outh:nf2.format(P.outh)};
-    const ev = C.sched.map((e,i)=>[new Date(B - e.off.reduce((a,x)=>a+(typeof x==='number'?x:P[x]),0)*H), e.cls, T.sched.ev[i][0], fill(T.sched.ev[i][1],v)]);
+    const panh = ballHours(B), t = Object.assign({}, P, {panh});
+    const v = {pfh:nf2.format(P.pfh), fridge:nf2.format(P.fridge), panh:nf0.format(panh), top:nf0.format(P.top), bottom:nf0.format(P.bottom), outh:nf2.format(P.outh)};
+    const ev = C.sched.map((e,i)=>[new Date(B - e.off.reduce((a,x)=>a+(typeof x==='number'?x:t[x]),0)*H), e.cls, T.sched.ev[i][0], fill(T.sched.ev[i][1],v)]);
     evs = ev.map(e=>e[0]); agenda = ev;
     const now = new Date(), fresh = !Object.values(done).some(Boolean);
     const late = fresh && ev[1][0] < now;   // nada feito e já não dá tempo: não aponta etapa do meio da receita
@@ -840,13 +860,13 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
       if(up) box.children[ev.indexOf(up)].classList.add('next-ev');
     }
     if(nx){ nx.hidden = !up && !late;   // aria-live: só reescreve quando o texto muda
-      if(up || late){ const soon = new Date(Math.ceil((+now + (B - ev[0][0]))/H)*H);
-        const h = late ? `${T.sched.soon} <b>${dfmt.format(soon)}, ${tfmt.format(soon)}<\/b><span class="em">${T.sched.soonWhy}<\/span>` : `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}<\/b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}<\/span>`;
+      if(up || late){ const soon = late && soonest(), s0 = late && new Date(startOf(soon));
+        const h = late ? `${T.sched.soon} <b>${dfmt.format(soon)}, ${tfmt.format(soon)}<\/b><span class="em">${T.sched.start} ${dfmt.format(s0)}, ${tfmt.format(s0)}<\/span>` : `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}<\/b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}<\/span>`;
         if(nx.dataset.h!==h){ nx.innerHTML = h; nx.dataset.h = h; } } }
     const msgs=[];
     if(ev[0][0] < now && fresh) msgs.push(T.sched.past);   // quem já começou não precisa do aviso
-    else if(ev[0][0] > now && ev[0][0].getHours() < 6) msgs.push(T.sched.night);
-    if(P.panh>C.warn.panhMax) msgs.push(T.sched.over36);
+    else if(ev[0][0] > now && ev.some(([d])=>d.getHours() < 6)) msgs.push(T.sched.night);
+    if(panh>C.warn.panhMax) msgs.push(T.sched.over36);
     if(warn){warn.innerHTML = msgs.join('<br>'); warn.hidden = !msgs.length;}
     // horário e selo "agora" em cada cartão; "faltam …" nos interlúdios
     let cur = -1; evs.forEach((d,i)=>{ if(d<=now) cur=i });
@@ -923,7 +943,7 @@ p.ok,p.warn,.dia li,.ins li,.pick,.checks li{break-inside:avoid}
   }
   on('modeFlour','click',()=>{ if(P.mode==='pizza'){P.flour=Math.round(calc().flour/10)*10; el('p-flour').value=P.flour} setMode('flour') });
   on('modePizza','click',()=>{ if(P.mode==='flour'){P.pizzas=calc().n; el('p-pizzas').value=P.pizzas} setMode('pizza') });
-  on('resetParams','click',()=>{const b=P.bake; P=Object.assign({},DEF,{bake:b}); store.set(LS+':p',P); syncInputs(); render()});
+  on('resetParams','click',()=>{const b=P.bake; P=Object.assign({},DEF,{bake:b},FIXED); store.set(LS+':p',P); syncInputs(); render()});
   on('resetChecks','click',()=>{done={}; shop={}; store.set(LS+':done',done); store.set(LS+':shop',shop); applyChecks(); renderSchedule()});
 
   // ---------- "Feito" e progresso ----------

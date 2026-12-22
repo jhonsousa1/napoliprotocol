@@ -446,7 +446,7 @@ def page(l, c):
     jr = build_journey(c, l, d, h)
     kit = kit_html(c, d, h)
     js = {k: v for k, v in d['js'].items() if k not in ('steps', 'src')}
-    js['cfg'] = {k: c[k] for k in ('id', 'targetSize', 'bakeAt', 'def', 'ls', 'features', 'warn', 'sched', 'timer', 'ld', 'adapt')}
+    js['cfg'] = {k: c[k] for k in ('id', 'targetSize', 'bakeAt', 'def', 'ls', 'features', 'warn', 'sched', 'timer', 'ld', 'adapt', 'old')}
     js['cfg']['journey'] = jr['meta']
     js['cfg']['recipes'] = [dict(id=o['id'], path=path(l, o), ls=o['ls'], name=RTEXT[o['id']][l]['html']['name'], w=o['def']['w']) for o in RECIPES]
     js['sched'] = d['js']['sched']

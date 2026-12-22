@@ -101,7 +101,7 @@
     "adj.motionSys": "Desligado pelo sistema (movimento reduzido).",
     "adj.recipeGo": "Ver a tabela completa",
     "panel.room": "Temperatura ambiente",
-    "panel.adaptNote": "Mudar a geladeira ou o ambiente recalcula os tempos de fermentação; você ainda pode ajustá-los à mão.",
+    "panel.adaptNote": "Mudar a geladeira ou o ambiente recalcula os tempos. O plano também pode deixar as bolas mais tempo na geladeira para nenhuma etapa cair de madrugada.",
     "log.h": "Diário de fornadas",
     "log.p": "Anote cada fornada: os parâmetros atuais são salvos junto. Mude uma variável por vez e compare.",
     "log.stone": "Pedra medida",
@@ -150,8 +150,7 @@
       "in": "em {rel}",
       "start": "Comece",
       "soon": "O mais cedo para comer é",
-      "soonWhy": "contando a partir de agora",
-      "night": "<b>O começo cai de madrugada.</b> Mude a hora em que vai comer para começar em um horário melhor."
+      "night": "<b>Uma etapa cai de madrugada.</b> Escolha comer mais tarde."
     },
     "timer": {
       "idle": "Lance a pizza e inicie.",

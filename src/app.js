@@ -8,9 +8,12 @@
   const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
   const el = id => document.getElementById(id);
   const on = (id, ev, fn) => { const e = el(id); if(e) e.addEventListener(ev, fn); return e; };
-  const FIXED = {pfh:DEF.pfh};   // pré-fermento: sempre o tempo da receita, mesmo com valor antigo salvo
-  let P = Object.assign({}, DEF, store.get(LS+':p')||{}, FIXED);
+  const FIXED = {pfh:DEF.pfh, v:2};   // pré-fermento: sempre o tempo da receita, mesmo com valor antigo salvo
   let done = store.get(LS+':done') || {}, shop = store.get(LS+':shop') || {};
+  const saved = store.get(LS+':p') || {};
+  const idle = !Object.values(done).some(Boolean);
+  if(!saved.v) for(const k in C.old) if(saved[k]===C.old[k] && (idle || k==='panh')) delete saved[k];   // padrão antigo salvo vira o novo; com massa em andamento, só o tempo muda
+  let P = Object.assign({}, DEF, saved, FIXED);
   const fill = (s,o) => s.replace(/\{(\w+)\}/g,(m,k)=> k in o ? o[k] : m);
 
   const nf0 = new Intl.NumberFormat(T.locale,{maximumFractionDigits:0});
@@ -27,6 +30,23 @@
   }
   function toLocalInput(t){const z=n=>String(n).padStart(2,'0');return `${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}T${z(t.getHours())}:${z(t.getMinutes())}`}
   if(!(new Date(P.bake) > Date.now() - 12*3600e3)) P.bake = nextDefaultBake();   // vazia, inválida ou vencida
+
+  // ---------- Tempo de geladeira das bolas ----------
+  // Conta para trás a partir da refeição; se a massa cair fora de 8h–23h30, recua para a noite anterior e a geladeira absorve a diferença.
+  const H = 3600e3, WORK = C.sched.map(e=>e.off).find(o=>o.length===3 && o[1]==='panh')[2];
+  function ballHours(B){
+    const out = B - P.outh*H, s = new Date(out - (P.panh+WORK)*H), h = s.getHours() + s.getMinutes()/60, last = 23.5 - WORK;
+    if(isNaN(s) || (h>=8 && h<=last)) return P.panh;
+    if(h<8) s.setDate(s.getDate()-1);
+    s.setHours(Math.floor(last), last%1*60, 0, 0);
+    return (out - s)/H - WORK;
+  }
+  const startOf = B => { const v = Object.assign({}, P, {panh:ballHours(B)}); return B - C.sched[0].off.reduce((a,x)=>a+(typeof x==='number'?x:v[x]),0)*H; };
+  function soonest(){   // primeira hora cheia, entre 11h e 22h, com começo ainda no futuro
+    const t = new Date(); t.setMinutes(0,0,0);
+    do t.setHours(t.getHours()+1); while(t.getHours()<11 || t.getHours()>22 || startOf(t) < Date.now());
+    return t;
+  }
 
   function calc(){
     const ratio = 1 + P.hyd/100 + P.salt/100 + P.oil/100 + P.yeast/100 + P.sugar/100;
@@ -45,7 +65,7 @@
        `${nF} × ${P.w} g + ${T.test} ${g(rem)} g` : (n>1 && Math.abs(per-P.w)>8 ? `${n+ (per>P.w?1:-1)} × ${g(total/(n+(per>P.w?1:-1)))} g` : '—');
     const sauceTotal = n*P.sauce, cheeseTotal = n*P.cheese, cans = Math.max(1, Math.ceil(sauceTotal/400));
     return {flour, water, salt, oil, yeast, sugar, total, pfFlour, pfWater, pfTotal:pfFlour+pfWater+yeast, finFlour, finWater, yeastFresh:yeast*3, waterT, room:P.room, n, per, alt, sauceTotal, cheeseTotal, cans,
-      canSalt: cans*4+'–'+cans*5, top:P.top, bottom:P.bottom, fridge:P.fridge, pfh:P.pfh, panh:P.panh, outh:P.outh, sauce:P.sauce, cheese:P.cheese,
+      canSalt: cans*4+'–'+cans*5, top:P.top, bottom:P.bottom, fridge:P.fridge, pfh:P.pfh, panh:ballHours(new Date(P.bake)), outh:P.outh, sauce:P.sauce, cheese:P.cheese,
       hydPct:pct(P.hyd), saltPct:pct(P.salt), oilPct:pct(P.oil), yeastPct:pct(P.yeast), sugarPct:pct(P.sugar), w:P.w, pizzaFlour:P.mode==='pizza'};
   }
 
@@ -71,9 +91,9 @@
     if(times) times.hidden = PRE || isNaN(B);
     const whens = document.querySelectorAll('[data-when]'), lefts = document.querySelectorAll('[data-left]');
     if(isNaN(B)){ evs = null; agenda = []; if(nx) nx.hidden = true; if(warn){warn.textContent = T.sched.empty; warn.hidden = PRE} if(box) box.innerHTML=''; whens.forEach(w=>w.textContent=''); lefts.forEach(w=>w.textContent=''); return }
-    const H = 3600e3;
-    const v = {pfh:nf2.format(P.pfh), fridge:nf2.format(P.fridge), panh:nf0.format(P.panh), top:nf0.format(P.top), bottom:nf0.format(P.bottom), outh:nf2.format(P.outh)};
-    const ev = C.sched.map((e,i)=>[new Date(B - e.off.reduce((a,x)=>a+(typeof x==='number'?x:P[x]),0)*H), e.cls, T.sched.ev[i][0], fill(T.sched.ev[i][1],v)]);
+    const panh = ballHours(B), t = Object.assign({}, P, {panh});
+    const v = {pfh:nf2.format(P.pfh), fridge:nf2.format(P.fridge), panh:nf0.format(panh), top:nf0.format(P.top), bottom:nf0.format(P.bottom), outh:nf2.format(P.outh)};
+    const ev = C.sched.map((e,i)=>[new Date(B - e.off.reduce((a,x)=>a+(typeof x==='number'?x:t[x]),0)*H), e.cls, T.sched.ev[i][0], fill(T.sched.ev[i][1],v)]);
     evs = ev.map(e=>e[0]); agenda = ev;
     const now = new Date(), fresh = !Object.values(done).some(Boolean);
     const late = fresh && ev[1][0] < now;   // nada feito e já não dá tempo: não aponta etapa do meio da receita
@@ -83,13 +103,13 @@
       if(up) box.children[ev.indexOf(up)].classList.add('next-ev');
     }
     if(nx){ nx.hidden = !up && !late;   // aria-live: só reescreve quando o texto muda
-      if(up || late){ const soon = new Date(Math.ceil((+now + (B - ev[0][0]))/H)*H);
-        const h = late ? `${T.sched.soon} <b>${dfmt.format(soon)}, ${tfmt.format(soon)}</b><span class="em">${T.sched.soonWhy}</span>` : `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}</b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}</span>`;
+      if(up || late){ const soon = late && soonest(), s0 = late && new Date(startOf(soon));
+        const h = late ? `${T.sched.soon} <b>${dfmt.format(soon)}, ${tfmt.format(soon)}</b><span class="em">${T.sched.start} ${dfmt.format(s0)}, ${tfmt.format(s0)}</span>` : `${up===ev[0]?T.sched.start:T.sched.next} <b>${dfmt.format(up[0])}, ${tfmt.format(up[0])}</b><span class="em">${up[2]} · ${fill(T.sched.in,{rel:relTxt(up[0]-now)})}</span>`;
         if(nx.dataset.h!==h){ nx.innerHTML = h; nx.dataset.h = h; } } }
     const msgs=[];
     if(ev[0][0] < now && fresh) msgs.push(T.sched.past);   // quem já começou não precisa do aviso
-    else if(ev[0][0] > now && ev[0][0].getHours() < 6) msgs.push(T.sched.night);
-    if(P.panh>C.warn.panhMax) msgs.push(T.sched.over36);
+    else if(ev[0][0] > now && ev.some(([d])=>d.getHours() < 6)) msgs.push(T.sched.night);
+    if(panh>C.warn.panhMax) msgs.push(T.sched.over36);
     if(warn){warn.innerHTML = msgs.join('<br>'); warn.hidden = !msgs.length;}
     // horário e selo "agora" em cada cartão; "faltam …" nos interlúdios
     let cur = -1; evs.forEach((d,i)=>{ if(d<=now) cur=i });
@@ -166,7 +186,7 @@
   }
   on('modeFlour','click',()=>{ if(P.mode==='pizza'){P.flour=Math.round(calc().flour/10)*10; el('p-flour').value=P.flour} setMode('flour') });
   on('modePizza','click',()=>{ if(P.mode==='flour'){P.pizzas=calc().n; el('p-pizzas').value=P.pizzas} setMode('pizza') });
-  on('resetParams','click',()=>{const b=P.bake; P=Object.assign({},DEF,{bake:b}); store.set(LS+':p',P); syncInputs(); render()});
+  on('resetParams','click',()=>{const b=P.bake; P=Object.assign({},DEF,{bake:b},FIXED); store.set(LS+':p',P); syncInputs(); render()});
   on('resetChecks','click',()=>{done={}; shop={}; store.set(LS+':done',done); store.set(LS+':shop',shop); applyChecks(); renderSchedule()});
 
   // ---------- "Feito" e progresso ----------

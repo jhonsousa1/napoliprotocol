@@ -28,7 +28,7 @@
     "cold.frio2.h": "That's it for today",
     "cold.frio2.p": "The dough balls rest covered, rising slowly and gaining flavour. The colder it is, the slower they ferment.",
     "plano.h": "3 days, little work",
-    "plano.p": "The dough spends almost all the time in the fridge. Your hands-on work adds up to a little over 2 h, spread across the days."
+    "plano.p": "The dough spends almost all the time in the fridge. Your hands-on work adds up to a little over 2 h, over three days in a row, always around the same time."
   },
   "rules": [
     "Sticky dough during mixing gets no extra flour.",
@@ -406,7 +406,7 @@
             "fix": [
               [
                 "How long in the fridge",
-                "The base recipe calls for 24–36 h at 5 °C. At {fridge} °C fermentation moves faster, so judge by how it looks."
+                "The base recipe calls for 24–36 h at 5 °C. At {fridge} °C fermentation moves faster, and about {panh} h has worked well. Judge by how it looks."
               ]
             ],
             "dia": {
@@ -438,6 +438,10 @@
             "ok": "Risen, lots of small bubbles and a few bigger ones, airy sides, holds its shape, not sunk and relaxed. In a 1 L tub, the dough reaches halfway.",
             "warn": "Don't ball it again. That knocks out the fermentation gas.",
             "fix": [
+              [
+                "I won't bake everything today",
+                "Bake half and keep the other dough balls covered in the fridge for the next day. Take them out about {outh} h before baking."
+              ],
               [
                 "It's warmer than usual",
                 "With more heat, leave it out for less time."

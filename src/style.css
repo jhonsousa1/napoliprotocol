@@ -417,7 +417,7 @@ html.mo dialog[open]{animation:drawer .28s var(--ease)}
   .hero-inner h1{text-shadow:0 2px 16px rgb(0 0 0/.75)}
   .open .tags{display:none}
   .hero-inner{width:min(100%,34rem);margin-inline:auto}
-  .hero-inner h1{--h:clamp(4rem,min(21vw,13svh),9rem)}
+  .hero-inner h1{--h:clamp(4rem,min(21vw,13svh),8.2rem)}
   .ask > .q{grid-column:1/-1}
   .tile:not(.open,.cold){display:flex;flex-direction:column}
   .tile:not(.open,.cold) .scene{order:-1;position:relative;top:auto;align-self:stretch;height:clamp(208px,58vw,420px)}
@@ -445,11 +445,11 @@ html.mo dialog[open]{animation:drawer .28s var(--ease)}
   .pick .name{font-size:2.125rem}
 }
 /* tablet em pé: a abertura tem altura de sobra, o texto fica ancorado embaixo */
-@media (min-width:601px) and (max-width:900px) and (min-height:900px){
+@media (min-width:601px) and (max-width:1000px) and (min-height:900px){
   .open{--pt:20px;align-items:end}
-  .open .scene img{inset:0 0 auto;height:72%;object-position:70% 50%}
+  .open .scene img{inset:0 0 auto;height:calc(100% - 440px);object-position:70% 50%}
   .hero-inner .lead{display:block}
-  .open .scene::after{background:linear-gradient(transparent 4%,rgb(18 20 22/.6) 13%,rgb(18 20 22/.8) 20%,rgb(18 20 22/.9) 46%,var(--paper) 72%)}
+  .open .scene::after{background:linear-gradient(transparent calc(100% - 760px),rgb(18 20 22/.66) calc(100% - 640px),rgb(18 20 22/.86) calc(100% - 560px),var(--paper) calc(100% - 450px))}
 }
 @media (max-width:420px){
   .ask{gap:10px}

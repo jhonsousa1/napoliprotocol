@@ -101,7 +101,7 @@
     "adj.motionSys": "Off: your system asks for reduced motion.",
     "adj.recipeGo": "See the full table",
     "panel.room": "Room temperature",
-    "panel.adaptNote": "Changing the fridge or room temperature recalculates the fermentation times; you can still edit them by hand.",
+    "panel.adaptNote": "Changing the fridge or room temperature recalculates the times. The plan may also keep the dough balls in the fridge longer so no step falls in the middle of the night.",
     "log.h": "Bake log",
     "log.p": "Record each bake: the current settings are saved with it. Change one variable at a time and compare.",
     "log.stone": "Stone measured",
@@ -150,8 +150,7 @@
       "in": "in {rel}",
       "start": "Start",
       "soon": "The earliest you can eat is",
-      "soonWhy": "counting from now",
-      "night": "<b>The start falls in the middle of the night.</b> Change when you will eat to start at a better time."
+      "night": "<b>One step falls in the middle of the night.</b> Choose to eat later."
     },
     "timer": {
       "idle": "Launch the pizza and start.",
